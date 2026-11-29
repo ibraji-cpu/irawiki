@@ -1,17 +1,23 @@
 ---
 title: "Kursi Wapres Ditinggal Gibran, Diisi Tanpa Suara Anak Muda"
 date: 2026-11-30T08:00:00+07:00
+lastmod: 2026-11-30
 description: "Gibran mundur, dua nama diajukan, MPR memilih 11 Desember. Di seluruh proses itu, tidak ada satu pun tahap yang bertanya kepada anak muda."
 author: "Ira Amalia"
 tags: ["wakil presiden", "Gibran", "Prabowo", "Gen Z", "MPR"]
 categories: ["Opini"]
 draft: false
 ai_generated: true
+cover: {image: images/og-image-wapres-pengganti-tanpa-suara-anak-muda.jpg, alt: 'Kursi Wapres Ditinggal Gibran, Diisi Tanpa Suara Anak Muda', relative: false}
+og_width: 1408
+og_height: 1760
 ---
 
 # Kursi Wapres Ditinggal Gibran, Diisi Tanpa Suara Anak Muda
 
 **Prabowo memilih dua nama untuk menjaga kekuasaan, dan tidak satu pun dari mereka dipilih dengan bertanya kepada Gen Z.**
+
+*Terakhir diperbarui: 30 November 2026.*
 
 *Guys*, Senin sore 23 November lalu, di Gedung Nusantara IV, Ketua MPR **Ahmad Muzani** membuka amplop dari Presiden dan membacakan dua nama: **Andi Amran Sulaiman** dan **Sugiono**. Selesai. Kursi Wakil Presiden yang ditinggalkan **Gibran Rakabuming Raka** sudah punya dua calon pengganti. Yang tidak ada di ruangan itu, di mana pun dalam proses ini, adalah anak muda.
 
