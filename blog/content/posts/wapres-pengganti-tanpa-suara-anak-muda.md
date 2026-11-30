@@ -11,7 +11,11 @@ ai_generated: true
 cover: {image: images/og-image-wapres-pengganti-tanpa-suara-anak-muda.jpg, alt: 'Kursi Wapres Ditinggal Gibran, Diisi Tanpa Suara Anak Muda', relative: false}
 og_width: 1408
 og_height: 1760
+audio_path: "/audio/wapres-pengganti-tanpa-suara-anak-muda.mp3"
 ---
+
+<img src="/images/og-image-wapres-pengganti-tanpa-suara-anak-muda.jpg" alt="Poster Open Graph: Dicari Wapres Pembela Anak Muda" style="width:100%;max-width:920px;display:block;margin:0 auto;border-radius:8px;background:#0b0b0b;">
+
 
 # Kursi Wapres Ditinggal Gibran, Diisi Tanpa Suara Anak Muda
 
