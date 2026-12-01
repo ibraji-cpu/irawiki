@@ -1,8 +1,8 @@
 ---
 title: "Danantara"
-description: 'Hub Badan Pengelola Investasi Daya Anagata Nusantara (BPI Danantara): peluncuran, rasionalisasi BUMN, Patriot Bond, polemik dividen dan pergantian Menteri Keuangan, laporan keuangan konsolidasian perdana 2025, serta penunjukan unit Danantara sebagai pengelola sementara eks konsesi RAPP.'
+description: 'Hub Badan Pengelola Investasi Daya Anagata Nusantara (BPI Danantara): peluncuran, rasionalisasi BUMN, Patriot Bond, polemik dividen dan pergantian Menteri Keuangan, laporan keuangan konsolidasian perdana 2025, serta penunjukan unit Danantara sebagai pengelola sementara eks konsesi RAPP, peta portofolio publik DIM, dan pengunduran diri CIO Pandu Sjahrir.'
 date: 2026-11-26
-updated: '2026-11-28'
+updated: '2026-12-01'
 aliases:
   - BPI Danantara
   - Danantara Indonesia
@@ -37,13 +37,23 @@ sumber:
     tanggal: "2026-11-03"
   - url: "https://investortrust.id/business/121299/berbalik-untung-danantara-investment-management-dim-raup-laba-rp705-73-miliar"
     tanggal: "2026-11-06"
+  - url: "https://www.bloombergtechnoz.com/detail-news/128819/danantara-dim-kelola-aset-rp60-6-triliun-sebagian-besar-di-as/2"
+    tanggal: "2026-11-25"
+  - url: "https://brief.id/danantara-investment-kelola-portofolio-investasi-senilai-rp606-triliun-hampir-40-di-as/"
+    tanggal: "2026-11-25"
+  - url: "https://furtherasia.com/danantara-overseas-investment-targets-40-share/"
+    tanggal: "2026-11-12"
+  - url: "https://www.danantaraindonesia.co.id/media-center/press-releases/pandu-sjahrir-concludes-service-danantara"
+    tanggal: "2026-12-01"
+  - url: "https://www.reuters.com/markets/asia/sovereign-fund-danantara-indonesias-chief-investment-officer-steps-down-2026-12-01/"
+    tanggal: "2026-12-01"
 ---
 
 # Danantara
 
 ## Ringkasan
 
-Badan Pengelola Investasi Daya Anagata Nusantara (BPI Danantara) diluncurkan 24 Februari 2025 sebagai pengelola investasi negara yang memegang seluruh BUMN — lebih dari 1.000 perusahaan. Sejak itu Danantara menjadi pusat tiga cerita yang saling terkait: rasionalisasi BUMN (290 entitas ditutup sampai Agustus 2026), penghimpunan dana lewat Patriot Bond (Rp51,75 triliun, Oktober 2025), dan polemik dividen — dividen BUMN kini mengalir ke Danantara, bukan ke kas negara, sehingga setoran dividen ke APBN menyusut dari Rp86,4 triliun (2024) menjadi Rp1,5 triliun (Semester I 2026). Polemik itu berujung pada pergantian Menteri Keuangan (Purbaya Yudhi Sadewa digantikan Suahasil Nazara, 14 September 2026) dan penegasan bahwa dividen diinvestasikan kembali lewat Danantara Asset Management (DAM) dan Danantara Investment Management (DIM), tidak disetor ke APBN 2026 maupun 2027. Laporan keuangan konsolidasian perdana Danantara dirilis 25 November 2026: total aset Rp11.607 triliun per 31 Desember 2025, dengan laba bersih proforma Rp259,6 triliun untuk 12 bulan 2025 — sementara lengan investasinya, DIM, justru memproyeksikan laba 2026 hanya Rp800 miliar, jauh di bawah target Rp3,4 triliun.
+Badan Pengelola Investasi Daya Anagata Nusantara (BPI Danantara) diluncurkan 24 Februari 2025 sebagai pengelola investasi negara yang memegang seluruh BUMN — lebih dari 1.000 perusahaan. Sejak itu Danantara menjadi pusat tiga cerita yang saling terkait: rasionalisasi BUMN (290 entitas ditutup sampai Agustus 2026), penghimpunan dana lewat Patriot Bond (Rp51,75 triliun, Oktober 2025), dan polemik dividen — dividen BUMN kini mengalir ke Danantara, bukan ke kas negara, sehingga setoran dividen ke APBN menyusut dari Rp86,4 triliun (2024) menjadi Rp1,5 triliun (Semester I 2026). Polemik itu berujung pada pergantian Menteri Keuangan (Purbaya Yudhi Sadewa digantikan Suahasil Nazara, 14 September 2026) dan penegasan bahwa dividen diinvestasikan kembali lewat Danantara Asset Management (DAM) dan Danantara Investment Management (DIM), tidak disetor ke APBN 2026 maupun 2027. Laporan keuangan konsolidasian perdana Danantara dirilis 25 November 2026: total aset Rp11.607 triliun per 31 Desember 2025, dengan laba bersih proforma Rp259,6 triliun untuk 12 bulan 2025 — sementara lengan investasinya, DIM, justru memproyeksikan laba 2026 hanya Rp800 miliar, jauh di bawah target Rp3,4 triliun. Portofolio publik dan treasury DIM senilai Rp60,6 triliun per 30 Oktober 2026 ternyata 86,7% ditempatkan di luar negeri — Amerika Serikat 39,6%, Indonesia hanya 13,3% — dan pada 30 November 2026 CIO Pandu Patria Sjahrir mengundurkan diri, sehingga DIM dipimpin langsung oleh CEO Danantara Rosan Roeslani.
 
 ## Apa relevansinya dengan anak muda?
 
@@ -51,7 +61,7 @@ Danantara memegang perusahaan-perusahaan yang menyentuh hidup sehari-hari anak m
 
 ## Fakta kunci
 
-- Peluncuran: BPI Danantara diluncurkan 24 Februari 2025 (UU 1/2025, PP 10/2025, Keppres 30/2025); CEO Rosan Roeslani, COO Dony Oskaria, CIO Pandu Patria Sjahrir.
+- Peluncuran: BPI Danantara diluncurkan 24 Februari 2025 (UU 1/2025, PP 10/2025, Keppres 30/2025); CEO Rosan Roeslani, COO Dony Oskaria, CIO Pandu Patria Sjahrir (CIO sampai 30 November 2026).
 - Rasionalisasi BUMN: 290 entitas ditutup sampai Agustus 2026 (target ≤300 entitas akhir 2026); SE Danantara 30 Juli 2025 menghapus tantiem komisaris BUMN (hemat ±Rp8 triliun/tahun).
 - Patriot Bond: diterbitkan DIM 22 Oktober 2025, realisasi Rp51,75 triliun (target Rp50 triliun), kupon 2% flat/tahun.
 - Total aset konsolidasi: Rp11.607 triliun per 31 Desember 2025 (+5% dari 31 Maret 2025); ekuitas Rp2.980 triliun (+5,6%).
@@ -59,6 +69,8 @@ Danantara memegang perusahaan-perusahaan yang menyentuh hidup sehari-hari anak m
 - Dividen BUMN: realisasi 2025 Rp143 triliun (Rp11 triliun disetor ke negara; sebagian pemberitaan menulis Rp11,8 triliun); proyeksi 2026 Rp100–160 triliun (minimal ~Rp140 triliun); target 2027 Rp140–160 triliun (belum final).
 - Dividen TIDAK disetor ke APBN 2026 dan 2027 — diinvestasikan kembali lewat DAM dan DIM. PNBP Kekayaan Negara Dipisahkan turun dari Rp86,4 triliun (2024) ke Rp12,7 triliun (2025) dan Rp1,5 triliun (Semester I 2026).
 - DIM (lengan investasi): total aset Rp140,03 triliun per 30 April 2026 — kas dan setara kas ~Rp123 triliun (87,9%), investasi ~Rp16,63 triliun; laba bersih 4 bulan sampai 30 April 2026 Rp705,73 miliar (US$40,61 juta); proyeksi laba bersih 2026 hanya Rp800 miliar vs RKAP Rp3,4 triliun (23,53%).
+- Portofolio publik & treasury DIM: Rp60,6 triliun per 30 Oktober 2026 — 86,7% di luar negeri (AS 39,6%, Indonesia 13,3%, Jepang 7,6%, Inggris 2,4%, China 2%, lain-lain 35,2%); saham 57,4% (negara maju 43,7%, Indonesia 9,1%, negara berkembang lain 4,6%), pendapatan tetap 31,3%, alternatif likuid 5,5%, kas 5,8%; eksposur ekosistem AI dan teknologi terkait ~18,58%.
+- Pandu Patria Sjahrir mundur: CIO BPI Danantara sekaligus CEO DIM menyelesaikan tugasnya efektif 30 November 2026 (diumumkan 1 Desember 2026, alasan fokus keluarga); DIM dipimpin langsung CEO Danantara Rosan Roeslani.
 - Kampung Haji Indonesia di Makkah: Danantara membeli hotel 1.461 kamar + lahan ±5,4 ha; 13 tower masih tahap desain.
 - Proyek: 6 proyek hilirisasi Danantara senilai US$7 miliar di 13 lokasi (groundbreaking 6 Februari 2026); PSEL Danantara Bekasi (Rp3 triliun) dan Bogor Raya 1 (Rp2,8 triliun, target operasi 2028).
 - Eks konsesi RAPP: PT Garuda Adidaya Nusantara (99% dimiliki PT Danantara Asset Management) ditunjuk pengelola sementara kawasan 338.536 ha eks PBPH RAPP di Riau (SK Menhut 971/2026, 19 Nov 2026); penunjukan ini bukan akuisisi (penegasan COO Danantara, 26 Nov 2026).
@@ -109,6 +121,8 @@ Menteri Keuangan Suahasil Nazara dan COO Danantara Dony Oskaria menegaskan pada 
 
 Rapat kerja Komisi XI DPR RI dengan PT Danantara Investment Management (DIM) dan PT Danantara Development Management Fund (DDMF) pada Selasa, 24 November 2026 — dipimpin Ketua Komisi XI Mukhamad Misbakhun — menyetujui Rencana Kerja dan Anggaran Tahunan (RKAT) 2027 dengan sembilan catatan, disertai permintaan jawaban tertulis atas seluruh pertanyaan anggota. Dalam pemaparannya, CEO Danantara Rosan Roeslani menyebut laba bersih DIM 2026 diproyeksikan hanya Rp800 miliar, anjlok 76% dari target RKAP Rp3,4 triliun (hanya 23,53% tercapai), terutama karena tekanan pasar modal: pendapatan dari lini pasar modal tercatat negatif Rp1,9 triliun. Tanpa memperhitungkan dampak pasar, laba DIM diperkirakan dapat mencapai Rp2,8 triliun; Return on Average Equity (ROAE) turun menjadi 0,8%, jauh di bawah target 3,5%. Total pendapatan DIM diproyeksikan Rp5,7 triliun (target Rp9,9 triliun); neraca DIM yang ditargetkan Rp248 triliun pada akhir 2026 diproyeksikan meningkat menjadi Rp421 triliun pada 2027. Investasi sektor privat telah mencapai Rp69 triliun melalui 39 transaksi dari lebih 600 peluang yang dikaji. Untuk 2027, DIM menargetkan pemulihan laba bersih menjadi Rp5–6 triliun dengan ROAE 4%. Anggota Komisi XI Marwan Jafar menegaskan persetujuan RKAT bukan stempel bahwa semua sudah beres — "justru ini adalah awal pengawasan yang lebih ketat" — dan mendesak DIM segera mempublikasikan Investment Policy Statement (IPS).
 
+Dalam raker yang sama, DIM memaparkan peta portofolio investasi publik dan treasury senilai Rp60,6 triliun per 30 Oktober 2026: 86,7% ditempatkan di luar negeri — Amerika Serikat 39,6% (sekitar Rp24 triliun), Jepang 7,6%, Inggris 2,4%, China 2%, dan negara lain 35,2% — sementara Indonesia hanya 13,3% (sekitar Rp8,06 triliun). Komposisinya didominasi saham 57,4% (saham negara maju 43,7%, saham Indonesia 9,1%, saham negara berkembang lain 4,6%), diikuti pendapatan tetap 31,3%, aset alternatif likuid 5,5%, dan kas serta instrumen jangka pendek 5,8%. Sektor terbesar di luar negeri adalah teknologi informasi, keuangan, dan industri; eksposur ke ekosistem AI dan teknologi terkait mencapai sekitar 18,58% dari total portofolio. Managing Director Treasury & Public Investment DIM Ali Setiawan menjelaskan diversifikasi itu menahan koreksi: portofolio hanya terkoreksi 8%, sementara IHSG turun 39% — dan koreksi diperkirakan mencapai 30% bila portofolio hanya berisi pasar modal Indonesia, dan 40% bila seluruhnya ekuitas Indonesia. Dalam RKAT 2027, DIM menerapkan komposisi 60% investasi privat jangka panjang dan 40% instrumen publik serta treasury. Terpisah dari itu, CEO Danantara Rosan Roeslani menargetkan alokasi geografis Danantara secara keseluruhan bergeser dari sekitar 80% domestik–20% internasional menjadi 60%–40%, dengan rencana membuka kantor di New York, Hong Kong, dan Arab Saudi (dilaporkan The Jakarta Post, 11 November 2026).
+
 ### 2026-11-25 — Laporan keuangan konsolidasian perdana: aset Rp11.607 triliun, laba proforma Rp259,6 triliun
 
 BPI Danantara merilis laporan keuangan konsolidasian 2025 pada Rabu, 25 November 2026, dalam konferensi pers di Wisma Danantara, Jakarta. CEO Rosan Roeslani menyampaikan laporan itu diserahkan Badan Pemeriksa Keuangan (BPK) pukul 10.00 WIB hari yang sama dengan opini Wajar Tanpa Pengecualian (WTP), lalu diteruskan ke dewan pengawas. Rosan menjelaskan keterlambatan rilis — lebih dari sebelas bulan setelah peluncuran — karena ini pertama kalinya konsolidasi lebih dari 1.000 perusahaan BUMN dari berbagai sektor. Total aset tercatat Rp11.607 triliun per 31 Desember 2025, naik 5% dari posisi 31 Maret 2025; total ekuitas Rp2.980 triliun (+5,6%). Pendapatan usaha proforma 12 bulan (Januari–Desember 2025) Rp3.073 triliun (periode 9 bulan April–Desember: Rp2.385,2 triliun); EBITDA proforma Rp704,7 triliun (9 bulan: Rp552,5 triliun); laba usaha proforma Rp520,1 triliun (9 bulan: Rp390,4 triliun); laba sebelum pajak proforma Rp367,4 triliun (9 bulan: Rp292,7 triliun); laba bersih proforma Rp259,6 triliun (9 bulan: Rp203,4 triliun), dengan ROE proforma 8,7%. Rosan mengakui 90% laba berasal dari hanya 6 BUMN. Dalam kesempatan yang sama, Managing Director Finance Arief Budiman menyampaikan penerimaan dividen BUMN 2025 sebesar Rp143 triliun — Rp11 triliun di antaranya sudah disetor ke negara (sebagian pemberitaan menulis Rp11,8 triliun) — serta proyeksi penerimaan dividen 2026 Rp100–160 triliun (minimal sekitar Rp140 triliun; pengelola DAM meminta Rp160 triliun) dan 2027 Rp140–160 triliun. Pemerintah sebelumnya menyampaikan dividen yang dikelola Danantara tidak akan disetor ke APBN pada 2026 dan 2027.
@@ -117,12 +131,17 @@ BPI Danantara merilis laporan keuangan konsolidasian 2025 pada Rabu, 25 November
 
 Reuters melaporkan Rabu, 25 November 2026, berdasarkan dokumen Kementerian Hukum, bahwa PT Garuda Adidaya Nusantara — disahkan 19 November 2026, hari yang sama dengan SK Menteri Kehutanan No. 971/2026 yang mencabut PBPH PT Riau Andalan Pulp and Paper (RAPP) seluas 338.536 ha di Riau — 99% sahamnya dimiliki PT Danantara Asset Management, sisanya PT Danantara Mitra Sinergi. Perusahaan itu ditunjuk Kementerian Kehutanan sebagai pengelola sementara kawasan eks konsesi RAPP. COO BPI Danantara Dony Oskaria menegaskan pada 26 November 2026 di DPR bahwa penunjukan itu bukan akuisisi: Garuda Adidaya hanya mengelola sementara sampai proses hukum pencabutan izin berjalan, dan BPI Danantara tidak terlibat dalam proses hukum itu. Pencabutan didasarkan pada temuan Satgas PKH — kebakaran gambut berulang, ±18.362,74 ha perkebunan sawit, ±541,46 ha tambang tanpa izin, dan ±211,54 ha kerusakan kawasan lindung. RAPP, unit APRIL Group di bawah Royal Golden Eagle milik Sukanto Tanoto, menyatakan telah menerima SK pencabutan dan sedang menelaah dasar penerbitannya.
 
+### 2026-11-30 — Pandu Patria Sjahrir mundur dari Danantara; Rosan Roeslani pimpin langsung DIM
+
+Danantara Indonesia mengumumkan pada Selasa, 1 Desember 2026, bahwa Pandu Patria Sjahrir telah menyelesaikan tugas dan kontribusinya sebagai Chief Investment Officer (CIO) BPI Danantara sekaligus CEO PT Danantara Investment Management (DIM), efektif 30 November 2026, untuk kembali fokus kepada keluarga — mengakhiri hampir dua tahun masa tugas sejak peluncuran Danantara. Seiring mundurnya Pandu, DIM dipimpin langsung oleh CEO BPI Danantara Rosan Perkasa Roeslani. Pengunduran diri itu terjadi kurang dari sepekan setelah Pandu memaparkan proyeksi laba DIM 2026 sebesar Rp800 miliar dalam raker Komisi XI DPR pada 24 November 2026.
+
 ## Aktor yang Terlibat
 
-- **Rosan Roeslani** — CEO BPI Danantara (merangkap Meninvest/Kepala BKPM).
+- **Rosan Roeslani** — CEO BPI Danantara (merangkap Meninvest/Kepala BKPM); memimpin langsung DIM sejak 30 November 2026.
 - **Dony Oskaria** — COO BPI Danantara; pengelola Danantara Asset Management (DAM).
-- **Pandu Patria Sjahrir** — CIO BPI Danantara; CEO PT Danantara Investment Management (DIM).
+- **Pandu Patria Sjahrir** — CIO BPI Danantara dan CEO PT Danantara Investment Management (DIM) sampai 30 November 2026 (mengundurkan diri).
 - **Arief Budiman** — Managing Director Finance Danantara.
+- **Ali Setiawan** — Managing Director Treasury & Public Investment PT Danantara Investment Management (DIM); menjelaskan strategi diversifikasi portofolio DIM di raker Komisi XI, 24 November 2026.
 - **Prabowo Subianto** — Presiden; meluncurkan Danantara dan mengganti Menkeu di tengah polemik dividen.
 - **Purbaya Yudhi Sadewa** — Menteri Keuangan 8 September–14 September 2026; mengumumkan rencana setoran dividen Rp120 triliun ke APBN 2026.
 - **Suahasil Nazara** — Menteri Keuangan sejak 14 September 2026 (Keppres 97/P/2026).
@@ -149,6 +168,11 @@ Reuters melaporkan Rabu, 25 November 2026, berdasarkan dokumen Kementerian Hukum
 - Bloomberg Technoz — https://www.bloombergtechnoz.com/detail-news/129000/profill-garuda-adidaya-anak-danantara-ambil-konsesi-rapp-tanoto — 26 November 2026 (Garuda Adidaya disahkan 19 Nov 2026, rapat tindak lanjut 24 Nov)
 - Kontan via TradingView — https://id.tradingview.com/news/kontan:43b3de9ad87ea:0/ — 26 November 2026 (Danantara tegaskan hanya kelola sementara, bukan akuisisi; Dony Oskaria di DPR)
 - LensaHukum — https://lensahukum.co.id/pemerintah-cabut-izin-konsesi-rapp — 27 November 2026 (SK 971/2026, dokumen AHU 25 Nov: 99 lembar saham DAM, sisanya Danantara Mitra Sinergi)
+- Bloomberg Technoz — https://www.bloombergtechnoz.com/detail-news/128819/danantara-dim-kelola-aset-rp60-6-triliun-sebagian-besar-di-as/2 — 25 November 2026 (portofolio publik & treasury Rp60,6 triliun per 30 Okt 2026, sebaran geografis, komposisi aset, eksposur AI ~18,5%)
+- brief.id — https://brief.id/danantara-investment-kelola-portofolio-investasi-senilai-rp606-triliun-hampir-40-di-as/ — 25 November 2026 (AS 39,6% atau Rp23,99 triliun, Indonesia 13,3%, ekuitas 57,4%)
+- FurtherAsia — https://furtherasia.com/danantara-overseas-investment-targets-40-share/ — 12 November 2026 (target alokasi geografis 60/40, kantor New York, Hong Kong, Arab Saudi; merujuk laporan The Jakarta Post 11 November 2026)
+- Danantara Indonesia — https://www.danantaraindonesia.co.id/media-center/press-releases/pandu-sjahrir-concludes-service-danantara — 1 Desember 2026 (Pandu selesai bertugas efektif 30 November 2026; DIM dipimpin langsung Rosan Roeslani)
+- Reuters — https://www.reuters.com/markets/asia/sovereign-fund-danantara-indonesias-chief-investment-officer-steps-down-2026-12-01/ — 1 Desember 2026 (Pandu mundur kurang dari sepekan setelah raker Komisi XI 24 November 2026)
 
 ## Catatan presisi
 
@@ -160,3 +184,5 @@ Reuters melaporkan Rabu, 25 November 2026, berdasarkan dokumen Kementerian Hukum
 - **"Dengan berat hati" dan klaim serupa dari Presiden soal Danantara** — tidak ada dalam draf ini; jangan tambahkan tanpa sumber.
 - Angka "290 BUMN ditutup" adalah posisi sampai Agustus 2026 (target ≤300 entitas akhir 2026), bukan peristiwa bertanggal tunggal — dicatat di Fakta kunci dan entri 2025-07-30, bukan sebagai entri kronologi tersendiri.
 - **Garuda Adidaya adalah pengelola sementara, bukan akuisisi** — penegasan COO BPI Danantara Dony Oskaria di DPR, 26 November 2026. Jangan tulis "Danantara mengakuisisi/mengambil alih konsesi RAPP" tanpa kualifikasi sementara.
+- **Portofolio Rp60,6 triliun adalah portofolio publik dan treasury DIM per 30 Oktober 2026** — bukan total aset Danantara (Rp11.607 triliun konsolidasi) dan bukan total aset DIM (Rp140,03 triliun per 30 April 2026). Jangan samakan ketiganya.
+- **Dua angka 60:40 yang berbeda jangan dicampur.** RKAT 2027 DIM memakai komposisi 60% investasi privat jangka panjang dan 40% instrumen publik serta treasury. Terpisah dari itu, target geografis Danantara secara keseluruhan adalah 60% domestik dan 40% internasional (dari sekitar 80:20) — target yang diumumkan CEO Rosan Roeslani dan dilaporkan The Jakarta Post, 11 November 2026.
