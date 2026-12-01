@@ -7,6 +7,7 @@ tags: ["wakil presiden", "Gibran", "Amran Sulaiman", "Sugiono", "MPR", "kejujura
 categories: ["Opini"]
 draft: false
 ai_generated: true
+audio_path: "/audio/kejujuran-syarat-lengkap-cawapres.mp3"
 ---
 
 # Lolos 15 Dokumen Bukan Vonis Jujur, Tapi Pelajaran Buat Anak Muda
