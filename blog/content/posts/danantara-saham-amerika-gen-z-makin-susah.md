@@ -11,7 +11,7 @@ ai_generated: true
 cover: {image: images/cover-danantara-saham-amerika.webp, alt: 'Danantara Main Saham di Amerika, Gen Z Makin Susah', relative: false}
 og_width: 2048
 og_height: 1152
-
+audio_path: "/audio/danantara-saham-amerika-gen-z-makin-susah.mp3"
 ---
 
 # Danantara Main Saham di Amerika, Gen Z Makin Susah
