@@ -31,13 +31,21 @@ sumber:
     tanggal: "2026-12-03"
   - url: "https://mediasharing.web.id/artikel/korban-kerusuhan-kendari-papua-14-tewas-menhan-tinjau-wamena"
     tanggal: "2026-12-03"
+  - url: "https://www.devdiscourse.com/article/international/4016496-at-least-62-killed-in-indonesias-papua-riots-since-tuesday-police-say"
+    tanggal: "2026-12-04"
+  - url: "https://thedaily.id/papua-unrest-leaves-62-dead-as-police-report-64-fatalities-overall/"
+    tanggal: "2026-12-04"
+  - url: "https://tribuanamuda.com/korban-tewas-kerusuhan-papua-jadi-17-sebelas-jenazah-ditemukan-di-paniai/"
+    tanggal: "2026-12-03"
+  - url: "https://checkwirenews.com/stories/at-least-17-reported-dead-in-unrest-in-indonesias-papua-region-around-independen/"
+    tanggal: "2026-12-04"
 ---
 
 # Kerusuhan Kendari–Papua 2026
 
 ## Ringkasan
 
-Pada Selasa, 1 Desember 2026, aksi Aliansi Mahasiswa Papua memperingati 1 Desember di Kendari, Sulawesi Tenggara, berujung bentrokan dan penyerangan serta pembakaran asrama mahasiswa Papua; dua mahasiswa meninggal di Kendari. Keesokan paginya beredar hoaks bahwa 18 mahasiswa Papua tewas dibakar di asrama itu — hoaks yang dibantah Polda Sultra, Gubernur Sultra, Menko Polkam, dan Komnas HAM, serta dinyatakan salah oleh cek fakta Tirto — dan memicu kerusuhan balasan di sejumlah wilayah Papua pada 2–3 Desember 2026, antara lain Jayapura, Nduga, Wamena, Sorong, Merauke, Nabire, dan Kaimana. Total korban tewas keseluruhan per 3 Desember 2026 belum mengendap: hitungan yang beredar berkisar dari 11 (Komnas HAM Jakarta) hingga minimal 53 (media lokal via Amnesty International), dan entri ini sengaja tidak memaksakan satu total.
+Pada Selasa, 1 Desember 2026, aksi Aliansi Mahasiswa Papua memperingati 1 Desember di Kendari, Sulawesi Tenggara, berujung bentrokan dan penyerangan serta pembakaran asrama mahasiswa Papua; dua mahasiswa meninggal di Kendari. Keesokan paginya beredar hoaks bahwa 18 mahasiswa Papua tewas dibakar di asrama itu — hoaks yang dibantah Polda Sultra, Gubernur Sultra, Menko Polkam, dan Komnas HAM, serta dinyatakan salah oleh cek fakta Tirto — dan memicu kerusuhan balasan di sejumlah wilayah Papua pada 2–3 Desember 2026, antara lain Jayapura, Nduga, Wamena, Sorong, Merauke, Nabire, dan Kaimana. Total korban tewas keseluruhan per 3 Desember 2026 belum mengendap: hitungan yang beredar berkisar dari 11 (Komnas HAM Jakarta) hingga minimal 53 (media lokal via Amnesty International), dan entri ini sengaja tidak memaksakan satu total. Pada 4 Desember 2026 Polri mengumumkan hitungan resmi baru: 62 tewas di Papua, total 64 termasuk Kendari (lihat entri 2026-12-04).
 
 ## Apa relevansinya dengan anak muda?
 
@@ -50,6 +58,7 @@ Korban dan pelaku peristiwa ini sebagian besar anak muda: mahasiswa Papua yang b
 - Papua, 2–3 Desember 2026: Jayapura 6 tewas, Nduga 4 tewas, Wamena sedikitnya 36 tewas (Polres Jayawijaya + RSUD Wamena via BBC); 8.058 warga mengungsi di Wamena.
 - Total korban tewas per 3 Desember 2026 masih divergen: Komnas HAM Jakarta 11; Kemenko Polkam ke Amnesty minimal 38; Komnas HAM Papua sekitar 40 di 6 wilayah; media lokal via Amnesty minimal 53.
 - Kamis, 3 Desember 2026: Menhan Sjafrie Sjamsoeddin bersama Kapolri, Panglima TNI, Kepala BIN, dan KSAD meninjau Wamena atas perintah Presiden Prabowo Subianto.
+- Kamis, 4 Desember 2026: Polri mengumumkan hitungan resmi baru — 62 tewas di Papua (Wamena 39), total 64 termasuk 2 Kendari; 69 luka; 11.111 mengungsi (lihat entri 2026-12-04).
 
 ## Kronologi
 
@@ -64,6 +73,12 @@ Kerusuhan balasan di Papua, 2–3 Desember 2026: di Jayapura 6 orang tewas (5 wa
 Total korban tewas keseluruhan per 3 Desember 2026 belum mengendap dan sengaja tidak disatukan di sini: Komnas HAM dalam konferensi pers Jakarta 3 Des menyebut total 11 orang (1 Kendari + 6 Jayapura + 4 Nduga — angka Wamena 36 belum masuk hitungan itu); Kemenko Polkam dalam pernyataan kepada Amnesty International menyebut minimal 38 tewas per Rabu malam (termasuk 1 Kendari), 80 luka-luka, dan 9.172 mengungsi; Komnas HAM Papua (Frits Ramandey) memperkirakan sekitar 40 tewas di 6 wilayah (Jayapura, Wamena, Sorong, Merauke, Nabire, Kaimana) dan menyatakan angka itu masih bisa naik atau turun setelah verifikasi; media lokal yang dikutip Amnesty menyebut minimal 53 tewas, 8 di antaranya anak-anak.
 
 Pada Kamis (3/12/2026) Menteri Pertahanan Sjafrie Sjamsoeddin bersama Kapolri Suyudi Ario Seto, Panglima TNI Agus Subiyanto, dan Kepala BIN Herindra — turut serta KSAD Jenderal Tandyo Budi Revita — meninjau Wamena atas perintah Presiden Prabowo Subianto untuk memulihkan ketertiban; Presiden menyampaikan belasungkawa kepada keluarga korban.
+
+### 2026-12-04
+
+Polri mengumumkan hitungan korban terbaru kerusuhan Kendari–Papua: sedikitnya 62 orang tewas di Papua — terbanyak di Wamena, 39 orang — dan total 64 orang termasuk dua korban tewas di Kendari, dalam konferensi pers di Jayapura, Jumat (4/12/2026), yang disampaikan juru bicara Polri Irjen Johnny Eddizon Isir; sebanyak 69 orang luka-luka (54 warga sipil, 2 anggota TNI, dan 13 anggota Polri) dan 11.111 warga mengungsi, dengan Wamena mencatat 8.722 pengungsi, Nabire 1.170, Oksibil 771, dan Kenyam 448, sementara kerusakan tercatat pada sekitar 277 bangunan, 95 sepeda motor, dan 23 mobil. Hitungan ini menggantikan angka Kemenko Polkam sedikitnya 38 tewas (3 Desember) dan angka media lokal sedikitnya 53 tewas; Reuters yang melaporkan pengumuman ini menyatakan tidak dapat memverifikasi secara independen hitungan Polri. Polri juga menyatakan telah menangkap dua orang atas dugaan penyebaran hoaks yang memicu kerusuhan — klaim 18 mahasiswa Papua tewas di Kendari — dan mengerahkan sekitar 1.900 personel dari luar Papua untuk memulihkan keamanan. Sebelumnya pada hari yang sama, The Jakarta Post melaporkan sedikitnya 47 tewas (36 di Wamena, 6 di Jayapura, 4 di Nduga, 1 di Kendari) tanpa menyebut satu sumber tunggal untuk total tersebut; angka itu sudah terlampaui hitungan Polri sore harinya.
+
+**Sengaja tidak masuk:** 11 jenazah di Paniai yang dilaporkan kawat AP 2 Desember — verifikasi ulang menunjukkan rincian itu identik dengan kebakaran Pasar Bapouda, Paniai Timur, 7 September 2026 (11 tewas, 6 di antaranya anak-anak, sekitar 40 kios terbakar), dan media yang memuatnya telah mengoreksi total terverifikasi kembali ke 11 orang pada 3 Desember 2026.
 
 ## Aktor yang Terlibat
 
@@ -91,6 +106,10 @@ Pada Kamis (3/12/2026) Menteri Pertahanan Sjafrie Sjamsoeddin bersama Kapolri Su
 - LensaHukum (mengutip Detikcom) — https://lensahukum.co.id/mahasiswa-uho-meninggal-kerusuhan-kendari — 3 Desember 2026 (Nachwareza meninggal 05.20 WITA, dirawat sejak 2 Des 01.04 WITA)
 - MediaSharing — https://mediasharing.web.id/artikel/korban-kerusuhan-kendari-papua-14-tewas-menhan-tinjau-wamena — 3 Desember 2026 (rincian 14 korban + Menhan Sjafrie dan KSAD turut meninjau Wamena)
 - Artikel Tumpal Daniel S, Terbitin — 3 Desember 2026 (sumber pemicu cek fakta; angka 13-nya tidak dipakai)
+- Reuters via Devdiscourse — https://www.devdiscourse.com/article/international/4016496-at-least-62-killed-in-indonesias-papua-riots-since-tuesday-police-say — 4 Desember 2026 (Polri: 62 tewas di Papua, total 64)
+- Thedaily.id — https://thedaily.id/papua-unrest-leaves-62-dead-as-police-report-64-fatalities-overall/ — 4 Desember 2026 (kutipan "Currently, the total number of fatalities stands at 64")
+- Tribuanamuda.com — https://tribuanamuda.com/korban-tewas-kerusuhan-papua-jadi-17-sebelas-jenazah-ditemukan-di-paniai/ — koreksi 3 Desember 2026 09:54 WIB (Paniai 11 jenazah = kebakaran 7 September 2026, komponen dihapus)
+- Checkwire News — https://checkwirenews.com/stories/at-least-17-reported-dead-in-unrest-in-indonesias-papua-region-around-independen/ — 4 Desember 2026 (penanda Paniai sebagai latar lama + jejak JP ≥47)
 
 ## Catatan presisi
 
