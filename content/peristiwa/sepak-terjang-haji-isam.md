@@ -2,7 +2,7 @@
 title: "Sepak Terjang Haji Isam"
 description: 'Living document manuver korporasi Haji Isam/Jhonlin Group: aksi mega-akuisisi, transaksi pasar modal, dan ekspansi konglomerasi.'
 date: 2026-10-09
-updated: '2026-11-13'
+updated: '2026-12-10'
 aliases:
   - Sepak Terjang Haji Isam
   - Aksi Korporasi Haji Isam
@@ -251,6 +251,16 @@ Bursa Efek Indonesia mengumumkan 300 saham baru berstatus High Shareholding Conc
 
 Penyesuaian perhitungan Indeks Harga Saham Gabungan (IHSG) berlaku mulai Jumat, 13 November 2026 untuk periode 13 November 2026–29 Januari 2027; IHSG kini dihitung dari 522 saham. PT Jhonlin Agro Raya Tbk (JARR) termasuk saham yang dikeluarkan dari perhitungan, disebut eksplisit bersama GIAA, HITS, dan PGEO. Jumlah saham yang dikeluarkan adalah 296 — bukan 300 seperti pemberitaan awal — berdasarkan evaluasi insidental BEI (Peng-00219/BEI.POP/11-2026, 12 November 2026); selisihnya karena 4 dari 300 saham HSC baru sebelumnya bukan konstituen IHSG. Keluar dari perhitungan IHSG bukan delisting; saham tetap diperdagangkan.
 
+### 2026-12-09 — Investigasi Gecko Project, OCCRP, dan Financial Times: dugaan pengalihan laba batu bara sekitar US$390 juta lewat perusahaan offshore
+
+Pada 9 Desember 2026, The Gecko Project bersama OCCRP dan Financial Times menerbitkan hasil investigasi "Coal Games" — bagian dari seri "The President's Man" — yang menduga kelompok usaha Jhonlin milik Andi Syamsuddin Arsyad (Haji Isam) mengalihkan keuntungan perdagangan batu bara ke luar negeri melalui perusahaan offshore. Investigasi itu berbasis arsip dokumen internal Jhonlin: laporan bank, kontrak, deklarasi pabean, dan email, termasuk ledger yang mencatat lebih dari 700 pengiriman batu bara antara Januari 2019 dan Mei 2022, total lebih dari 40 juta ton. Menurut ledger itu, Jhonlin menjual batu bara kepada tiga perusahaan offshore — Colestar Resources, Castro Enterprises, dan Alphington Universal — seharga US$1,3 miliar, lalu ketiga perusahaan itu menjualnya lagi seharga US$1,69 miliar; selisih sekitar US$390 juta (estimasi investigasi) dibukukan di luar Indonesia. Contoh yang dirinci investigasi adalah pengiriman Oktober 2021 dengan kapal Ikan Selayang: 54.500 ton batu bara dari Bunati, Kalimantan Selatan, menuju Guangzhou, Tiongkok. Colestar Resources — terdaftar di British Virgin Islands — membeli batu bara itu seharga US$45,28 per ton dan menjualnya lagi US$108,50 per ton; selisih sekitar US$63 per ton atau sekitar US$3,4 juta untuk satu kargo itu, sementara batu bara dikirim langsung dari Indonesia ke Tiongkok tanpa singgah. Deklarasi ekspor Jhonlin ke Bea Cukai Indonesia mencantumkan Colestar sebagai pembeli dengan nilai sekitar US$45 per ton — angka yang menjadi dasar perhitungan pajak ekspor.
+
+Investigasi itu juga menemukan bahwa SPT Pajak Penghasilan PT Jhonlin Group tahun 2021 — diajukan April 2022 — mencentang "tidak ada" transaksi dengan pihak berelasi dan/atau pihak di negara suaka pajak, padahal sekitar 80% pendapatan perusahaan tahun itu berasal dari penjualan batu bara kepada Colestar, Alphington, dan Castro. Dokumen internal yang sama mencatat ketiga perusahaan itu di bawah unit bisnis "marketing" Jhonlin dan transaksi di antaranya dicatat sebagai "intercompany"; staf Jhonlin disebut menegosiasikan harga dengan pembeli akhir, mengelola pengiriman, dan mengakses rekening bank ketiga perusahaan itu. PRAKARSA, kelompok riset kebijakan pajak yang berbasis di Jakarta, menaksir pajak yang terutang mencapai US$86–97,5 juta bila seluruh selisih itu diperlakukan sebagai laba kena pajak. Jason Ward dari Centre for International Corporate Tax Accountability and Research menilai pola itu "bisa jadi penggelapan pajak" (tax evasion), dan Laode Muhammad Syarif, mantan Wakil Ketua KPK, menilai penyembunyian hubungan itu memenuhi ambang SPT yang sengaja tidak benar.
+
+Dua menteri Kabinet Prabowo Subianto disebut dalam investigasi sebagai mantan eksekutif lama Jhonlin yang diduga memainkan peran kunci. Dody Hanggodo, Menteri Pekerjaan Umum, dinyatakan sebagai beneficial owner Colestar dalam email kepada First Abu Dhabi Bank — OCCRP menegaskan kepemilikan itu tidak dapat diverifikasi independen karena kerahasiaan yurisdiksi offshore — dan putrinya, Aurellia Tsabitha Meidirama, tercatat menerima "gaji" US$25.000 hampir setiap bulan dari rekening Colestar di Singapura antara Februari 2020 dan November 2021, satu-satunya gaji yang pernah dibayar Colestar menurut rekening yang tersedia. Dudy Purwagandhi, Menteri Perhubungan, tercatat sebagai pemegang saham mayoritas PT Baramega Citra Mulia Persada — salah satu dari tiga perusahaan pemasok batu bara ke perusahaan offshore — direktur Dilston Capital, pengelola Seacons Trading sampai setidaknya 2020, dan direktur Parveen Resources (Singapura) sejak 2013 sampai awal 2023. Seacons dan Dilston — keduanya terdaftar di British Virgin Islands — menerima lebih dari US$29 juta dari ketiga perusahaan perantara dan membiayai penyewaan jet dan helikopter pribadi serta hotel mewah. Investigasi itu mencatat Presiden Prabowo Subianto dalam pidato 20 Mei 2026 menyebut praktik under-invoicing sebagai "essentially fraud". Haji Isam, Jhonlin Group, Dody Hanggodo, Dudy Purwagandhi, dan Direktorat Jenderal Pajak tidak merespons permintaan komentar investigasi itu.
+
+Entri ini mencatat terbitnya investigasi dan apa yang dituduhkannya — bukan putusan hukum. Sampai entri ini ditulis, belum ada pemeriksaan DJP, penyidikan, atau penetapan pengadilan atas dugaan tersebut.
+
 ## Aktor yang Terlibat
 
 - [[andi-syamsuddin-arsyad|Andi Syamsuddin Arsyad (Haji Isam)]] — Pengusaha nasional asal Batulicin, Kalimantan Selatan; pengendali utama Jhonlin Group dan UBO dari PT Jhonlin Baratama serta PT Jhonlin Agro Raya Tbk.
@@ -269,6 +279,19 @@ Penyesuaian perhitungan Indeks Harga Saham Gabungan (IHSG) berlaku mulai Jumat, 
 - Hera F. Haryn — EVP Corporate Communication & Social Responsibility PT Bank Central Asia Tbk yang membantah rumor akuisisi BBCA.
 - Jahja Setiaatmadja — Presiden Direktur PT Bank Central Asia Tbk yang menegaskan kepemilikan dan pengendali BCA tetap solid di bawah Grup Djarum.
 - Bahlil Lahadalia — Menteri Energi dan Sumber Daya Mineral (ESDM) yang mengklarifikasi independensi proses persetujuan RKAB tambang BYAN.
+
+- Dody Hanggodo — Menteri Pekerjaan Umum (sejak 2024); mantan eksekutif Jhonlin; dinyatakan beneficial owner Colestar dalam email ke bank (kepemilikan tidak terverifikasi independen oleh OCCRP); putrinya menerima US$25.000/bulan dari Colestar.
+- Dudy Purwagandhi — Menteri Perhubungan (sejak 2024); mantan eksekutif Jhonlin; pemegang saham mayoritas PT Baramega Citra Mulia Persada; direktur Dilston Capital dan Parveen Resources; pengelola Seacons Trading.
+- PT Jhonlin Group — Perusahaan batu bara utama Jhonlin Group; penjual utama dalam ledger 700+ pengiriman ke perusahaan offshore; SPT 2021-nya mencentang "tidak ada" transaksi pihak berelasi.
+- Colestar Resources Limited — Perusahaan perantara terdaftar di British Virgin Islands; pembeli batu bara Jhonlin dan penjual ke pembeli akhir.
+- Castro Enterprises Limited — Perusahaan perantara terdaftar di Marshall Islands.
+- Alphington Universal Limited — Perusahaan perantara terdaftar di Marshall Islands.
+- Seacons Trading — Perusahaan terdaftar di British Virgin Islands; menerima dana dari perusahaan perantara dan membiayai jet/helikopter pribadi.
+- Dilston Capital — Perusahaan terdaftar di British Virgin Islands; menyalurkan dana ke Seacons Trading.
+- Parveen Resources — Perusahaan Singapura; menangani pengeluaran keluarga Isam; Dudy Purwagandhi direktur 2013–awal 2023.
+- PT Baramega Citra Mulia Persada — Salah satu dari tiga perusahaan pemasok batu bara ke perusahaan offshore; Dudy Purwagandhi pemegang saham mayoritas (2018–2019).
+- KUD Gajah Mada — Salah satu dari tiga perusahaan pemasok; staf Jhonlin menyiapkan laporan keuangannya.
+- Aurellia Tsabitha Meidirama — Putri Dody Hanggodo; menerima US$25.000/bulan dari Colestar (Februari 2020–November 2021).
 
 ## Peristiwa Terkait & Milestone
 
@@ -311,6 +334,11 @@ Penyesuaian perhitungan Indeks Harga Saham Gabungan (IHSG) berlaku mulai Jumat, 
 - [BCA Bantah Isu Rumor Akuisisi Saham BBCA oleh Haji Isam](https://www.bloombergtechnoz.com/detail-news/122777/bca-jawab-kabar-haji-isam-akuisisi-saham-perusahaan) — Bloomberg Technoz, 28 September 2026.
 - Moody's Ratings Press Release: Moody's changes PT Bayan Resources Tbk's outlook to negative; affirms Ba1 ratings, 18 September 2026.
 
+### Sumber Peristiwa Desember 2026
+- The Gecko Project. "Coal Games." 9 Desember 2026. https://thegeckoproject.org/articles/coal-games/
+- OCCRP. "Files Reveal Offshore Firms Reselling Coal From Indonesian Conglomerate — And Bankrolling Luxury Spending." 9 Desember 2026. https://www.occrp.org/en/investigation/files-reveal-offshore-firms-reselling-coal-from-indonesian-conglomerate-and-bankrolling-luxury-spending
+- Anthony Budiawan (PEPS). "Jhonlin dan Pihak Terkait Perlu Segera Menjawab Laporan Investigasi Internasional." 10 Desember 2026. (dicantumkan sebagai pemicu verifikasi; analisis hukum Pasal 18 UU PPh, Pasal 39 dan 43A UU KUP, serta sudut DBH adalah analisis penulis, bukan dari investigasi)
+
 ## Catatan presisi
 
 - **Free float JARR 13,25%** (porsi masyarakat 1.222.950.000 dari 9.230.665.050 saham, laporan keuangan JARR). Angka "free float 7%" yang beredar di artikel viral tidak bersumber dan keliru.
@@ -326,3 +354,7 @@ Penyesuaian perhitungan Indeks Harga Saham Gabungan (IHSG) berlaku mulai Jumat, 
 - **Koreksi eksternal:** tesis MoneyTalk.id (16 Oktober 2026) soal absennya nama Haji Isam dari daftar pemegang saham RANS >1% tidak didukung data KSEI 31 Agustus 2026 yang mencatat 1,40%.
 - **Batas:** halaman ini tidak menyimpulkan adanya pelanggaran pasar modal oleh pihak mana pun.
 
+- **Tuduhan, bukan putusan:** investigasi 9 Desember 2026 menuduh berdasarkan dokumen internal; belum ada pemeriksaan DJP, penyidikan, atau putusan pengadilan. Halaman ini tidak menyimpulkan adanya pelanggaran pajak oleh pihak mana pun.
+- **Angka estimasi:** US$390 juta adalah estimasi investigasi ("estimated", "potential gross profits") dari ledger internal — bukan angka yang ditetapkan otoritas pajak. Rp6,63 triliun adalah konversi dengan kurs ~Rp17.000, bukan angka investigasi.
+- **Kepemilikan Colestar belum terverifikasi independen:** OCCRP menegaskan tidak dapat memverifikasi independen klaim bahwa Dody Hanggodo adalah beneficial owner Colestar; klaim itu berasal dari satu email kepada First Abu Dhabi Bank.
+- **Semua pihak tidak merespons:** Isam, Jhonlin Group, Dody Hanggodo, Dudy Purwagandhi, dan DJP tidak merespons permintaan komentar sebelum terbit.
