@@ -2,7 +2,7 @@
 title: "Pemilihan Wakil Presiden Pengganti 2026"
 description: 'Hub pemilihan Wakil Presiden pengganti Gibran Rakabuming Raka: pengunduran diri, tahapan MPR, pengajuan dua nama oleh Presiden, dan sidang paripurna pemilihan.'
 date: 2026-11-24
-updated: '2026-11-25'
+updated: '2026-12-11'
 aliases:
   - Pemilihan Wapres Pengganti 2026
   - Suksesi Wakil Presiden 2026
@@ -37,7 +37,7 @@ sumber:
 
 ## Ringkasan
 
-Wakil Presiden Gibran Rakabuming Raka mengundurkan diri dan menyerahkan surat pengunduran diri kepada Presiden Prabowo Subianto pada 11 November 2026; surat itu diserahkan ke MPR pada 12 November 2026. MPR menyiapkan pemilihan pengganti dari dua calon yang diusulkan Presiden (Pasal 8 ayat (2) UUD 1945, selambat-lambatnya 60 hari). Rapat Gabungan MPR 13 November 2026 menargetkan sidang paripurna 2 Desember 2026; Rapat Gabungan 16 November 2026 mengundurkannya menjadi Rabu, 9 Desember 2026, dengan tenggat pengajuan dua nama Rabu, 25 November 2026. Presiden Prabowo Subianto menyerahkan dua nama itu lebih awal, Senin sore, 23 November 2026 — **Andi Amran Sulaiman** dan **Sugiono** — dan Rapat Gabungan MPR menggeser sidang paripurna menjadi **Jumat, 11 Desember 2026** (penghitungan 14 hari kerja, bukan hari kalender). Verifikasi dokumen kedua calon dijadwalkan hingga 1 Desember 2026; pemeriksaan kesehatan keduanya dijadwalkan Kamis, 26 November 2026 di RSPAD Gatot Soebroto.
+Wakil Presiden Gibran Rakabuming Raka mengundurkan diri dan menyerahkan surat pengunduran diri kepada Presiden Prabowo Subianto pada 11 November 2026; surat itu diserahkan ke MPR pada 12 November 2026. MPR menyiapkan pemilihan pengganti dari dua calon yang diusulkan Presiden (Pasal 8 ayat (2) UUD 1945, selambat-lambatnya 60 hari). Rapat Gabungan MPR 13 November 2026 menargetkan sidang paripurna 2 Desember 2026; Rapat Gabungan 16 November 2026 mengundurkannya menjadi Rabu, 9 Desember 2026, dengan tenggat pengajuan dua nama Rabu, 25 November 2026. Presiden Prabowo Subianto menyerahkan dua nama itu lebih awal, Senin sore, 23 November 2026 — **Andi Amran Sulaiman** dan **Sugiono** — dan Rapat Gabungan MPR menggeser sidang paripurna menjadi **Jumat, 11 Desember 2026** (penghitungan 14 hari kerja, bukan hari kalender). Verifikasi dokumen kedua calon dijadwalkan hingga 1 Desember 2026; pemeriksaan kesehatan keduanya dijadwalkan Kamis, 26 November 2026 di RSPAD Gatot Soebroto. Sidang paripurna Jumat, 11 Desember 2026 menetapkan **Andi Amran Sulaiman** sebagai Wakil Presiden pengganti lewat musyawarah mufakat — tanpa pemungutan suara — dan ia dilantik sore harinya.
 
 ## Apa relevansinya dengan anak muda?
 
@@ -51,6 +51,7 @@ Wakil Presiden pengganti akan menjabat sampai 2029 dan ikut menentukan arah kebi
 - Verifikasi dokumen calon: dijadwalkan hingga 1 Desember 2026 (menurut Ketua MPR Ahmad Muzani); hasilnya dibawa ke rapat gabungan MPR 1 Desember 2026. Jendela lama 25 November–8 Desember 2026 (menurut Ketua Tim Verifikasi Habiburokhman, 16 November 2026) sudah tidak berlaku.
 - Pemeriksaan kesehatan kedua calon: dijadwalkan Kamis, 26 November 2026 di RSPAD Gatot Soebroto (jadwal, bukan hasil).
 - Sidang Paripurna MPR untuk memilih, mengesahkan, dan melantik Wapres pengganti: Jumat, 11 Desember 2026 (digeser dari 9 Desember 2026 oleh Rapat Gabungan MPR; sebelumnya target awal 2 Desember 2026).
+- Hasil 11 Desember 2026: **Andi Amran Sulaiman** ditetapkan Wakil Presiden pengganti lewat musyawarah mufakat (tanpa voting) setelah Sugiono mempersilakan Amran; dilantik sore harinya pukul sekitar 16.18 WIB (Ketetapan MPR Nomor 5/MPR/2026).
 - Batas 60 hari: 11 Januari 2027 — TURUNAN hitung (60 hari dari 12 November 2026), bukan tanggal yang dinyatakan resmi; perlu konfirmasi saat MPR menyatakan kekosongan jabatan secara formal.
 
 ## Kronologi
@@ -80,12 +81,20 @@ Panitia Ad Hoc MPR menggelar rapat perdana pada Kamis, 19 November 2026, dan men
 
 Presiden Prabowo Subianto menyerahkan surat pengusulan dua nama calon wakil presiden kepada pimpinan Majelis Permusyawaratan Rakyat (MPR), di Gedung Nusantara IV, Kompleks Parlemen, Senayan, Jakarta, Senin sore (23/11/2026), untuk mengisi kekosongan jabatan wakil presiden setelah Gibran Rakabuming Raka mengundurkan diri. Ketua MPR Ahmad Muzani membacakan isi surat itu: "Satu, Andi Amran Sulaiman. Dua, Sugiono." Amran Sulaiman saat ini menjabat Menteri Pertanian (sekaligus Kepala Badan Pangan Nasional sejak 13 Oktober 2025); Sugiono menjabat Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan sekaligus Sekretaris Jenderal Partai Gerindra. Prabowo menjelaskan pertimbangannya memilih keduanya "semata-mata prestasi, pengabdian, kesetiaan kepada negara" dan keyakinan keduanya akan bekerja sebaik-baiknya; ia menyatakan telah berkonsultasi dengan partai-partai koalisi pengusung di parlemen serta Dewan Pembina Partai Gerindra, dan menegaskan konstitusi hanya membolehkan pengajuan dua nama. MPR akan memverifikasi kelengkapan persyaratan administratif kedua kandidat selama 14 hari kerja; Ketua Tim Verifikasi Pemilihan Wapres Habiburokhman menyampaikan kedua kandidat tidak harus mengundurkan diri dari jabatan menteri selama mengikuti proses pemilihan — kewajiban mundur baru berlaku setelah terpilih dan dilantik — dan pemeriksaan kesehatan keduanya dijadwalkan Kamis (26/11/2026) di RSPAD Gatot Soebroto. Ketua MPR Muzani mengumumkan Sidang Paripurna MPR untuk memilih, menetapkan, dan melantik wakil presiden pengganti ditetapkan pada Jumat, 11 Desember 2026 — diubah dari jadwal sebelumnya 9 Desember 2026 melalui rapat gabungan pimpinan MPR. Pemilihan dilakukan oleh 732 anggota MPR (580 anggota DPR dan 152 anggota DPD); calon peraih suara terbanyak ditetapkan sebagai wakil presiden terpilih untuk melanjutkan sisa masa jabatan hingga 2029, sesuai Pasal 8 ayat (2) UUD 1945 yang mewajibkan MPR menyelenggarakan sidang paling lambat 60 hari sejak kekosongan jabatan.
 
+### 2026-12-11 — Paripurna MPR: Amran Sulaiman ditetapkan Wapres pengganti lewat musyawarah mufakat; dilantik sore harinya
+
+Sidang Paripurna MPR, Jumat 11 Desember 2026 pukul 09.00 WIB di Gedung Nusantara, Kompleks Parlemen, Senayan, menetapkan Andi Amran Sulaiman sebagai Wakil Presiden Republik Indonesia untuk sisa masa jabatan 2024–2029, menggantikan Gibran Rakabuming Raka. Ketetapan pemberhentian Gibran disahkan pagi itu; penetapan Amran dan Sugiono sebagai calon nomor urut 1 dan 2 dikukuhkan. Hadir 715 dari 732 anggota MPR. Usai presentasi kedua calon, sidang diskors sekitar pukul 14.00 untuk musyawarah tertutup dalam rapat gabungan; kedua calon diberi kesempatan berdiskusi, dan Sugiono mempersilakan Amran — menurut Ketua MPR Ahmad Muzani, keduanya merasa sama-sama bagian dari tim Presiden Prabowo Subianto dan bertanggung jawab menjaga soliditas pemerintahan. Muzani meminta persetujuan anggota yang hadir atas penetapan Amran; seluruh anggota yang hadir menyatakan setuju. Tidak ada pemungutan suara yang digelar.
+
+Siang harinya peta dukungan terbuka berbalik: PAN (Sekjen Eko Hendro Purnomo) dan Demokrat mengumumkan dukungan kepada Amran, sehingga hitungan terbuka menjadi 194 kursi untuk Amran (Golkar 102, PAN 48, Demokrat 44) berbanding 155 untuk Sugiono (Gerindra 86, NasDem 69); PDIP, PKB, dan PKS belum membuka nama, dan 152 suara DPD bersifat perorangan. Pembalikan itu tidak sampai diuji lewat voting karena Sugiono mengalah dalam musyawarah.
+
+Pelantikan digelar sore harinya: Amran mengucapkan sumpah sekitar pukul 16.18 WIB, dipandu Ketua MPR Ahmad Muzani, berdasarkan Ketetapan MPR Nomor 5/MPR/2026 tentang Pelantikan Wakil Presiden Republik Indonesia untuk Sisa Masa Jabatan 2024–2029, lalu menandatangani berita acara pelantikan. Presiden Prabowo Subianto tiba sekitar pukul 15.25 WIB dan menyaksikan pelantikan; Gibran Rakabuming Raka juga hadir menyaksikan pelantikan penggantinya. Amran menjadi Wakil Presiden ke-15.
+
 ## Aktor yang Terlibat
 
 - **Gibran Rakabuming Raka** — Wakil Presiden yang mengundurkan diri, 11–12 November 2026.
 - **Prabowo Subianto** — Presiden; menerima surat pengunduran diri dan mengusulkan dua nama calon pengganti pada 23 November 2026 (Andi Amran Sulaiman dan Sugiono) serta meminta pengunduran paripurna ke 9 Desember 2026 (kemudian digeser ke 11 Desember 2026).
-- **Andi Amran Sulaiman** — Calon resmi Wapres pengganti (diajukan 23 November 2026); Menteri Pertanian, Kepala Badan Pangan Nasional sejak 13 Oktober 2025.
-- **Sugiono** — Calon resmi Wapres pengganti (diajukan 23 November 2026); Menko PMK, Sekjen Partai Gerindra.
+- **Andi Amran Sulaiman** — Wakil Presiden pengganti (ditetapkan 11 Desember 2026 lewat musyawarah mufakat, dilantik sore harinya); sebelumnya calon resmi (diajukan 23 November 2026); Menteri Pertanian, Kepala Badan Pangan Nasional sejak 13 Oktober 2025.
+- **Sugiono** — Calon resmi Wapres pengganti (diajukan 23 November 2026); mempersilakan Amran dalam musyawarah 11 Desember 2026; Menko PMK, Sekjen Partai Gerindra.
 - **Ahmad Muzani** — Ketua MPR.
 - **Bambang Wuryanto (Bambang Pacul)** — Ketua Tim Ad Hoc MPR (PDI Perjuangan).
 - **Lestari Moerdijat** — Koordinator Tim Verifikasi MPR (NasDem).
@@ -105,10 +114,15 @@ Presiden Prabowo Subianto menyerahkan surat pengusulan dua nama calon wakil pres
 - Garuda TV — https://garuda.tv/prestasi-pengabdian-jadi-modal-amran-sugiono-jadi-cawapres-prabowo/ — 24 November 2026 (paripurna diubah dari 9 Desember menjadi 11 Desember 2026 melalui rapat gabungan pimpinan MPR)
 - NTV News — https://www.ntvnews.id/news/01127380/mpr-verifikasi-amran-dan-sugiono-hingga-1-desember-pemilihan-wapres-digelar-11-desember — 24 November 2026 (verifikasi hingga 1 Desember, rapat gabungan 1 Desember)
 
+- InfoPublik — https://aadtoday.com/detail/10243/mpr-ri-tetapkan-andi-amran-sulaiman-sebagai-wapres-melalui-musyawarah-mufakat-93b2b402ce — 11 Desember 2026 (penetapan Amran lewat musyawarah mufakat; Sugiono mempersilakan Amran; 715 anggota hadir)
+- NTV News — https://www.ntvnews.id/news/01130442/amran-dilantik-jadi-wapres-jam-4-sore-ini — 11 Desember 2026 (pelantikan pukul 16.00 WIB; sidang diskors hingga 15.30 WIB)
+- Apakabar Online — https://apakabaronline.com/sah-andi-amran-sulaiman-resmi-dilantik-jadi-wakil-presiden-ri/ — 11 Desember 2026 (sumpah sekitar 16.18 WIB; Ketetapan MPR Nomor 5/MPR/2026; Prabowo tiba 15.25 WIB; Gibran hadir)
+- The Asian Post — https://asianpost.id/plot-twist-sugiono-mengalah-amran-sulaiman-wapres-terpilih/ — 11 Desember 2026 (Sugiono mengalah; peta dukungan berbalik: Golkar 102, PAN 48, Demokrat 44 ke Amran)
+
 ## Catatan presisi
 
 - **Koreksi susulan 25 November 2026 (PR #186 sudah merge):** paripurna 9 Desember 2026 sudah DIUBAH lagi menjadi Jumat, 11 Desember 2026 oleh Rapat Gabungan MPR (penghitungan 14 hari memakai hari kerja, bukan hari kalender). Tenggat dua nama 25 November 2026 juga sudah kedaluwarsa sebagai tenggat berjalan — nama sudah diserahkan 23 November 2026 sore. Entri 2026-11-16 dan 2026-11-19 di atas adalah catatan historis keputusan saat itu dan TIDAK diubah; yang diperbaiki adalah Ringkasan, Fakta kunci, Aktor, dan bagian ini.
-- Sidang paripurna 11 Desember 2026 adalah jadwal yang disepakati, bukan hasil pemilihan.
+- Sidang paripurna 11 Desember 2026 SUDAH berlangsung dan hasilnya tercatat di entri 2026-12-11: Amran ditetapkan lewat musyawarah mufakat, tanpa voting.
 - Jendela verifikasi 25 November–8 Desember 2026 (Habiburokhman, 16 November 2026) sudah digantikan: verifikasi dijadwalkan hingga 1 Desember 2026 dan hasilnya dibawa ke rapat gabungan 1 Desember 2026 (menurut Muzani, via NTV News).
 - Jumlah anggota tim ad hoc TIDAK dimasukkan — sumber berbeda: 36 anggota (Antara) vs 26 anggota (InvestorTrust). Jumlah 36 orang tim verifikasi mengikuti sumber Beritakota.id 13 November 2026.
 - "Sekitar 22 syarat" adalah ucapan Muzani ("kalau enggak salah ada 22 syarat"), bukan angka resmi yang dikonfirmasi.
@@ -116,3 +130,5 @@ Presiden Prabowo Subianto menyerahkan surat pengusulan dua nama calon wakil pres
 - Entri 2026-11-12 sudah ada di hub Polemik Ijazah Gibran (kronologi lengkapnya di sana; di sini dicatat ringkas sebagai titik awal suksesi, diisi dari entri hub Gibran yang sudah di main). Entri 2026-11-11 (surat ke Prabowo) belum ada di hub Gibran — hub Gibran pada tanggal itu hanya mencatat pencabutan suket (Kepdirjen 206/2026). Entri 2026-11-13 dan 2026-11-16 sudah diajukan lewat pantauan 14 dan 17 November 2026 dan menunggu injeksi Hermes ke hub Gibran; per 24 Nov keduanya BELUM masuk main, jadi hub baru ini menjadi tempat pertama keduanya di main — Hermes perlu tahu agar tidak menduplikasi saat injeksi pantauan berjalan.
 - Batas 60 hari (11 Januari 2027) adalah hitungan turunan dari 12 November 2026 — belum ada pernyataan resmi MPR yang menyebut tanggal itu; jangan ditulis sebagai tenggat resmi.
 - Belum diverifikasi dalam draf ini: frasa "dengan berat hati" dari Presiden — jangan tambahkan tanpa sumber.
+- **Tidak ada perolehan suara:** karena tidak ada pemungutan suara, angka 194 berbanding 155 adalah hitungan dukungan terbuka (pernyataan fraksi), bukan hasil pemungutan suara. Jangan ditulis sebagai hasil voting.
+- **Klaim "Amran menang" yang beredar siang 11 Desember 2026 (sebelum ada voting) tidak dipakai sebagai sumber** — hasilnya memang Amran, tetapi mekanismenya musyawarah setelah Sugiono mengalah, bukan voting. Yang dipakai adalah penetapan resmi MPR dan pelantikan.
