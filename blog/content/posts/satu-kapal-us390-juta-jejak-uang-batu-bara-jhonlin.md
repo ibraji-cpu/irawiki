@@ -7,6 +7,7 @@ tags: ["Haji Isam", "Jhonlin Group", "Batu Bara", "Pajak", "OCCRP"]
 categories: ["Opini"]
 draft: false
 ai_generated: true
+audio_path: "/audio/satu-kapal-us390-juta-jejak-uang-batu-bara-jhonlin.mp3"
 ---
 
 # Satu Kapal, US$390 Juta: Jejak Uang Batu Bara Jhonlin di Luar Negeri
