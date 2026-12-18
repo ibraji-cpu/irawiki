@@ -7,6 +7,7 @@ tags: ["Wapres Pengganti", "MPR", "Amran Sulaiman", "Sugiono", "Gibran"]
 categories: ["Opini"]
 draft: false
 ai_generated: true
+audio_path: "/audio/amran-wapres-tanpa-voting-sugiono-mengalah.mp3"
 ---
 
 # Tanpa Voting, Amran Jadi Wapres: Sugiono yang Mengalah
