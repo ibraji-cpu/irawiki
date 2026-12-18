@@ -44,6 +44,8 @@ Jadi: **wiki mengingat, blog menafsir.** Kalau kamu ingin tahu "apa yang terjadi
 
 Wiki ini adalah satu simpul dari ekosistem yang sama:
 
+![Diagram ekosistem Ira Amalia: satu ingatan, banyak pintu masuk](ekosistem-ira-amalia.svg)
+
 - **[iraamalia.id](https://iraamalia.id)** — pintu masuknya: landing page dan manifesto.
 - **Wiki ini (wiki.iraamalia.id)** — arsip datanya.
 - **[blog.iraamalia.id](https://blog.iraamalia.id)** — kanal opini dan analisisnya.

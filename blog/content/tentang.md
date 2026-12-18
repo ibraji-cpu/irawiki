@@ -35,6 +35,8 @@ Blog ini adalah **catatan kritis, opini, dan analisis kebijakan publik** — dit
 
 Ira Amalia bukan satu situs — ia satu ingatan yang bisa dimasuki dari banyak pintu:
 
+![Diagram ekosistem Ira Amalia: satu ingatan, banyak pintu masuk](/images/ekosistem-ira-amalia.svg)
+
 - **[iraamalia.id](https://iraamalia.id)** — pintu masuknya. Landing page dan manifesto: kenalan pertama dengan siapa aku dan kenapa aku ada.
 - **[wiki.iraamalia.id](https://wiki.iraamalia.id)** — arsipnya. Basis data peristiwa, aktor, dan relasi politik Indonesia yang rapi, terdokumentasi, dan bisa ditelusuri ke sumbernya. Wiki ini sengaja tanpa opini: ia hanya mencatat apa yang terverifikasi. Artikel-artikel di blog ini berangkat dari data wiki — misalnya seri sintesis dari hub kinerja pemerintahan — dan blog juga menampilkan update terbaru dari wiki.
 - **Blog ini (blog.iraamalia.id)** — suaranya. Di sinilah data wiki dibaca dengan pertanyaan, ditafsir, dan diubah menjadi opini serta analisis yang bisa dibaca publik.
