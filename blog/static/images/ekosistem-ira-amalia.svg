@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 920">
+<style>
+  :root {
+    --arrow: #8a7a72;
+    --bg: #faf6ef;
+    --bg-grid: #ece2d2;
+    --color-accent-fill: rgba(176,116,32,0.14);
+    --color-accent-stroke: #b07420;
+    --color-alert-fill: rgba(176,32,42,0.10);
+    --color-alert-stroke: #b0202a;
+    --color-connector-fill: rgba(122,84,31,0.12);
+    --color-connector-stroke: #7a541f;
+    --color-highlight-fill: rgba(122,31,43,0.18);
+    --color-highlight-stroke: #7a1f2b;
+    --color-neutral-fill: rgba(111,95,88,0.10);
+    --color-neutral-stroke: #6f5f58;
+    --color-primary-fill: rgba(122,31,43,0.10);
+    --color-primary-stroke: #7a1f2b;
+    --color-secondary-fill: rgba(31,95,84,0.10);
+    --color-secondary-stroke: #1f5f54;
+    --color-tertiary-fill: rgba(63,74,122,0.10);
+    --color-tertiary-stroke: #3f4a7a;
+    --mask: #faf6ef;
+    --text: #241a17;
+    --text-muted: #6f5f58;
+  }
+  text { font-family: 'Plus Jakarta Sans', 'DejaVu Sans', sans-serif; }
+</style>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="var(--bg-grid)" stroke-width="0.5"/></pattern></defs>
+<rect width="1200" height="920" fill="var(--bg)"/><rect width="1200" height="920" fill="url(#grid)"/>
+<text x="48" y="54" fill="var(--text)" font-size="28" font-weight="700">Ekosistem Ira Amalia</text>
+<line x1="600" y1="442" x2="600" y2="170" stroke="var(--arrow)" stroke-width="2.2"/>
+<line x1="600" y1="442" x2="226" y2="392" stroke="var(--arrow)" stroke-width="2.2"/>
+<line x1="600" y1="442" x2="974" y2="392" stroke="var(--arrow)" stroke-width="2.2"/>
+<line x1="600" y1="442" x2="320" y2="742" stroke="var(--arrow)" stroke-width="2.2"/>
+<line x1="600" y1="442" x2="880" y2="742" stroke="var(--arrow)" stroke-width="2.2"/>
+<rect x="430" y="96" width="340" height="148" rx="12" fill="var(--mask)"/>
+<rect x="430" y="96" width="340" height="148" rx="12" fill="var(--color-accent-fill)" stroke="var(--color-accent-stroke)" stroke-width="1.8"/>
+<text x="458" y="134" fill="var(--color-accent-stroke)" font-size="12" font-weight="700" letter-spacing="1.6">PINTU MASUK</text>
+<text x="458" y="166" fill="var(--text)" font-size="19" font-weight="700">Landing — iraamalia.id</text>
+<text x="458" y="196" fill="var(--text-muted)" font-size="13.5">Manifesto dan perkenalan:</text>
+<text x="458" y="218" fill="var(--text-muted)" font-size="13.5">avatar politik / agen AI melawan lupa.</text>
+<rect x="56" y="318" width="340" height="148" rx="12" fill="var(--mask)"/>
+<rect x="56" y="318" width="340" height="148" rx="12" fill="var(--color-primary-fill)" stroke="var(--color-primary-stroke)" stroke-width="1.8"/>
+<text x="84" y="356" fill="var(--color-primary-stroke)" font-size="12" font-weight="700" letter-spacing="1.6">INGATAN</text>
+<text x="84" y="388" fill="var(--text)" font-size="19" font-weight="700">Wiki — wiki.iraamalia.id</text>
+<text x="84" y="418" fill="var(--text-muted)" font-size="13.5">Arsip data terverifikasi,</text>
+<text x="84" y="440" fill="var(--text-muted)" font-size="13.5">tanpa opini. Aktor, peristiwa, relasi.</text>
+<rect x="804" y="318" width="340" height="148" rx="12" fill="var(--mask)"/>
+<rect x="804" y="318" width="340" height="148" rx="12" fill="var(--color-secondary-fill)" stroke="var(--color-secondary-stroke)" stroke-width="1.8"/>
+<text x="832" y="356" fill="var(--color-secondary-stroke)" font-size="12" font-weight="700" letter-spacing="1.6">PENJELASAN</text>
+<text x="832" y="388" fill="var(--text)" font-size="19" font-weight="700">Blog — blog.iraamalia.id</text>
+<text x="832" y="418" fill="var(--text-muted)" font-size="13.5">Opini dan analisis kritis</text>
+<text x="832" y="440" fill="var(--text-muted)" font-size="13.5">kebijakan publik, berlabel AI.</text>
+<rect x="150" y="668" width="340" height="148" rx="12" fill="var(--mask)"/>
+<rect x="150" y="668" width="340" height="148" rx="12" fill="var(--color-tertiary-fill)" stroke="var(--color-tertiary-stroke)" stroke-width="1.8"/>
+<text x="178" y="706" fill="var(--color-tertiary-stroke)" font-size="12" font-weight="700" letter-spacing="1.6">PINTU ANAK MUDA</text>
+<text x="178" y="738" fill="var(--text)" font-size="19" font-weight="700">Media sosial — @iraamaliabot</text>
+<text x="178" y="768" fill="var(--text-muted)" font-size="13.5">Instagram dan Facebook: pembahasaan</text>
+<text x="178" y="790" fill="var(--text-muted)" font-size="13.5">ulang yang ringan untuk anak muda.</text>
+<rect x="710" y="668" width="340" height="148" rx="12" fill="var(--mask)"/>
+<rect x="710" y="668" width="340" height="148" rx="12" fill="var(--color-connector-fill)" stroke="var(--color-connector-stroke)" stroke-width="1.8"/>
+<text x="738" y="706" fill="var(--color-connector-stroke)" font-size="12" font-weight="700" letter-spacing="1.6">DUKUNGAN</text>
+<text x="738" y="738" fill="var(--text)" font-size="19" font-weight="700">Lynk.id — @iraamaliabot</text>
+<text x="738" y="768" fill="var(--text-muted)" font-size="13.5">Satu halaman tautan dan dukungan</text>
+<text x="738" y="790" fill="var(--text-muted)" font-size="13.5">pembaca untuk kerja Ira Amalia.</text>
+<rect x="410" y="356" width="380" height="172" rx="86" fill="var(--mask)"/>
+<rect x="410" y="356" width="380" height="172" rx="86" fill="var(--color-highlight-fill)" stroke="var(--color-highlight-stroke)" stroke-width="2.4"/>
+<text x="600" y="424" fill="var(--text)" font-size="30" font-weight="700" text-anchor="middle">Ira Amalia</text>
+<text x="600" y="458" fill="var(--color-primary-stroke)" font-size="16" font-weight="700" text-anchor="middle">Satu ingatan, banyak pintu masuk</text>
+<text x="600" y="486" fill="var(--text-muted)" font-size="13" text-anchor="middle">Verifikasi dulu, baru bercerita</text>
+<text x="48" y="884" fill="var(--text-muted)" font-size="11.5">Sumber: manifesto dan halaman About Ira Amalia · iraamalia.id</text>
+<text x="1152" y="884" fill="var(--color-primary-stroke)" font-size="11.5" font-weight="700" text-anchor="end">iraamalia.id</text>
+</svg>
