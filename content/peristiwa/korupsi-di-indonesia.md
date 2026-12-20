@@ -2,7 +2,7 @@
 title: "Korupsi di Indonesia"
 description: 'Ringkasan sistemik korupsi di Indonesia pasca-reformasi 1998: kelahiran KPK, pasang surut pemberantasan, dan pola perkara besar.'
 date: 2026-10-15
-updated: '2026-11-19'
+updated: '2026-12-09'
 aliases:
   - Korupsi Indonesia
   - Tindak Pidana Korupsi di Indonesia
@@ -65,9 +65,13 @@ sumber:
     tanggal: "2026-11-13"
   - url: "https://tribratanews.sumsel.polri.go.id/berita/kortastipidkor-polri-dan-polda-sumsel-sita-44-aset-senilai-rp28627-miliar-terkait-kasus-pembiayaan-lpei"
     tanggal: "2026-11-12"
+  - url: "https://www.ppatk.go.id/siaran_pers/read/1722/keadilan-tidak-berhenti-pada-pemidanaan-ppatk-dorong-pemulihan-hak-korban-kejahatan.html"
+    tanggal: "2026-12-09"
+  - url: "https://www.ppatk.go.id/news/read/1649/dukungan-presiden-prabowo-subianto-kerja-nyata-ppatk-menjaga-indonesia.html"
+    tanggal: "2026-08-26"
 kategori: hukum-dan-pertanahan
-last_updated: "2026-11-12"
-last_verified: "2026-11-15"
+last_updated: "2026-12-09"
+last_verified: "2026-12-20"
 ---
 
 # Korupsi di Indonesia
@@ -92,6 +96,7 @@ Angka-angkanya juga tidak boleh dibaca sebagai anggaran yang berpindah. Rp2,3 tr
 - **OTT ATR/BPN Bogor:** 15 September 2026, 8 tersangka.
 - **OTT BNPB:** 13 Oktober 2026, 5 tersangka ditetapkan 14 Oktober 2026.
 - **Sitaan perkara BNPB:** total barang bukti Rp5,47 miliar per pengumuman KPK 17 Oktober 2026.
+- **Data PPATK Januari–November 2026:** nominal dugaan tindak pidana korupsi Rp25,92 triliun dari total Rp604,36 triliun; pertambangan Rp209,51 triliun, perpajakan Rp183,77 triliun, kepabeanan Rp67,17 triliun (rilis PPATK 9 Desember 2026). Nominal dugaan dalam produk intelijen keuangan, bukan kerugian negara atau putusan pengadilan.
 
 ## Kronologi
 
@@ -209,13 +214,22 @@ Menurut ICW bersama Koalisi Advokasi Perampasan Aset, UU ini "palsu" karena tiga
 
 Presisi: pengesahan paripurna belum berarti berlaku. UU masih menunggu pengesahan Presiden dan pengundangan, dan menurut Pasal 74 baru berlaku dan dilaksanakan 12 bulan setelah diundangkan serta setelah terbentuknya badan pengelola aset (Pasal 53) dan badan pengawas (Pasal 61). Nomor UU belum ada.
 
+### 2026-12-09 — PPATK: nominal dugaan korupsi Rp25,92 triliun, di bawah pertambangan dan pajak-kepabeanan
+
+Pusat Pelaporan dan Analisis Transaksi Keuangan (PPATK) menyampaikan data produk intelijen keuangannya dalam kegiatan diseminasi pemulihan kerugian korban tindak pidana pencucian uang di Jakarta, Rabu 9 Desember 2026. Kepala PPATK Ivan Yustiavandana menyatakan sepanjang Januari–November 2026 PPATK menghasilkan 1.256 produk intelijen keuangan dengan total nominal dugaan tindak pidana Rp604,36 triliun. Lima kategori dengan nominal terbesar adalah pertambangan Rp209,51 triliun, perpajakan Rp183,77 triliun, kepabeanan Rp67,17 triliun, perjudian Rp28,26 triliun, dan korupsi Rp25,92 triliun; kelimanya mencakup sekitar 85,2 persen dari keseluruhan nominal yang teridentifikasi pada periode tersebut. Gabungan perpajakan dan kepabeanan mencapai Rp250,94 triliun.
+
+Komposisi itu berbeda dari tahun-tahun sebelumnya menurut data PPATK yang sama: pada 2024 korupsi mendominasi sekitar 67,4 persen dari total nominal dugaan tindak pidana yang teridentifikasi, sedangkan pada 2025 nominal terbesar berasal dari perpajakan dan pertambangan yang bersama-sama mencakup 69,7 persen. Sepanjang Januari 2024–November 2026 PPATK menghasilkan 3.615 produk intelijen keuangan — 2.725 Hasil Analisis, 40 Hasil Pemeriksaan, dan 850 Informasi — dengan total nominal dugaan tindak pidana Rp4.148,58 triliun.
+
+Presisi: seluruh angka di atas adalah nominal dugaan tindak pidana yang teridentifikasi dalam produk intelijen keuangan PPATK, bukan kerugian negara, bukan nilai pajak atau bea yang terbukti tidak dibayar, bukan hasil sitaan, dan bukan putusan pengadilan. PPATK tidak merinci jumlah kasus, tersangka, atau status penegakan hukum per kategori dalam rilis ini, sehingga komposisi nominal tidak dapat dibaca sebagai ukuran naik-turunnya kejahatan itu sendiri. Angka 98,7 persen yang beredar dalam pemberitaan adalah capaian jumlah produk (1.256 produk Januari–November 2026 dibanding 1.273 produk sepanjang 2025), bukan perbandingan nominal; nominal 2025 sebesar Rp2.084,57 triliun.
+
 ## Pola Umum
 
-Kasus-kasus di atas memperlihatkan pola berulang: (1) korupsi pengadaan barang/jasa dengan melibatkan pejabat pembuat komitmen dan pihak swasta rekanan; (2) suap perizinan di sektor agraria/pertanahan; (3) penyelewengan dana bantuan — baik bansos maupun dana kebencanaan — yang mestinya untuk masyarakat terdampak.
+Kasus-kasus di atas memperlihatkan pola berulang: (1) korupsi pengadaan barang/jasa dengan melibatkan pejabat pembuat komitmen dan pihak swasta rekanan; (2) suap perizinan di sektor agraria/pertanahan; (3) penyelewengan dana bantuan — baik bansos maupun dana kebencanaan — yang mestinya untuk masyarakat terdampak; (4) dalam data intelijen keuangan PPATK, nominal dugaan tindak pidana yang teridentifikasi tidak lagi terkonsentrasi pada korupsi: pada Januari–November 2026 kategori terbesar adalah pertambangan, disusul perpajakan dan kepabeanan, sedangkan korupsi berada di urutan kelima — komposisi identifikasi, bukan vonis dan bukan kerugian negara.
 
 ## Aktor yang Terlibat
 
 - [[kpk|Komisi Pemberantasan Korupsi (KPK)]] — lembaga penegak utama pemberantasan korupsi sejak 2002/2003
+- Pusat Pelaporan dan Analisis Transaksi Keuangan (PPATK) — lembaga intelijen keuangan; data nominal dugaan tindak pidana per kategori (9 Desember 2026)
 
 ## Peristiwa Terkait
 
@@ -251,7 +265,12 @@ Kasus-kasus di atas memperlihatkan pola berulang: (1) korupsi pengadaan barang/j
 - Jakarta Review, "Pasal Kekayaan Tidak Wajar Dihapus, RUU Perampasan Aset Dinilai Tumpul Hadapi Koruptor Besar" — https://jakrev.com/nasional/pasal-kekayaan-tidak-wajar-dihapus-ruu-perampasan-aset-dinilai-tumpul-hadapi-koruptor-besar/ — 19 November 2026
 - Naskah RUU Perampasan Aset Terkait Tindak Pidana Korupsi dan Tindak Pidana Lainnya (draf tingkat I, 18 November 2026, 74 pasal) — dokumen PDF kiriman user, bukan URL.
 
+- PPATK, "Keadilan Tidak Berhenti pada Pemidanaan, PPATK Dorong Pemulihan Hak Korban Kejahatan" (siaran pers B/010/HM.01/3.1/XII/2026) — https://www.ppatk.go.id/siaran_pers/read/1722/keadilan-tidak-berhenti-pada-pemidanaan-ppatk-dorong-pemulihan-hak-korban-kejahatan.html — 9 Desember 2026
+- PPATK, "Dukungan Presiden Prabowo Subianto, Kerja Nyata PPATK Menjaga Indonesia" — https://www.ppatk.go.id/news/read/1649/dukungan-presiden-prabowo-subianto-kerja-nyata-ppatk-menjaga-indonesia.html — 26 Agustus 2026 (dasar kalimat presisi bahwa nominal indikasi tidak serta-merta merupakan kerugian negara atau hasil kejahatan yang disita)
+
 ## Catatan presisi
 
 - Status hukum mengikuti pernyataan resmi: yang "diamankan" dalam OTT belum tentu menjadi tersangka; yang menjadi tersangka belum tentu divonis bersalah.
 - Entri kronologi dapat ditambah seiring munculnya kasus baru yang terverifikasi; setiap penambahan wajib mencantumkan sumber.
+- Nominal PPATK (mis. korupsi Rp25,92 triliun dan pajak-kepabeanan Rp250,94 triliun, Januari–November 2026) adalah nominal dugaan tindak pidana dalam produk intelijen keuangan. Jenis angkanya berbeda dari kerugian negara yang ditetapkan pengadilan, nilai suap yang diterima, dan nilai barang bukti yang disita pada entri-entri lain di halaman ini; jangan dijumlahkan atau diperbandingkan seolah satu jenis.
+- Komposisi kategori PPATK berubah antar-tahun (korupsi sekitar 67,4 persen pada 2024; perpajakan dan pertambangan 69,7 persen pada 2025; korupsi urutan kelima pada Januari–November 2026). Tanpa rincian jumlah kasus per kategori, perubahan komposisi ini tidak membuktikan korupsi menurun atau kejahatan pajak meningkat; ia mencatat apa yang teridentifikasi dalam produk intelijen PPATK pada periode tersebut.
