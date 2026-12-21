@@ -2,7 +2,7 @@
 title: "Danantara"
 description: 'Hub Badan Pengelola Investasi Daya Anagata Nusantara (BPI Danantara): peluncuran, rasionalisasi BUMN, Patriot Bond, polemik dividen dan pergantian Menteri Keuangan, laporan keuangan konsolidasian perdana 2025, serta penunjukan unit Danantara sebagai pengelola sementara eks konsesi RAPP, peta portofolio publik DIM, dan pengunduran diri CIO Pandu Sjahrir.'
 date: 2026-11-26
-updated: '2026-12-01'
+updated: '2026-12-21'
 aliases:
   - BPI Danantara
   - Danantara Indonesia
@@ -62,6 +62,7 @@ Danantara memegang perusahaan-perusahaan yang menyentuh hidup sehari-hari anak m
 ## Fakta kunci
 
 - Peluncuran: BPI Danantara diluncurkan 24 Februari 2025 (UU 1/2025, PP 10/2025, Keppres 30/2025); CEO Rosan Roeslani, COO Dony Oskaria, CIO Pandu Patria Sjahrir (CIO sampai 30 November 2026).
+- Dasar hukum & struktur: UU 1/2025 membentuk Danantara; UU 16/2025 (6 Oktober 2025) mengubah Kementerian BUMN menjadi BP BUMN (regulator), negara memegang 1% saham Seri A Dwiwarna via Kepala BP BUMN dan 99% saham Seri B via Danantara; PP 10/2025 sebagaimana diubah PP 19/2026 mengatur organisasi dan tata kelola Danantara.
 - Rasionalisasi BUMN: 290 entitas ditutup sampai Agustus 2026 (target ≤300 entitas akhir 2026); SE Danantara 30 Juli 2025 menghapus tantiem komisaris BUMN (hemat ±Rp8 triliun/tahun).
 - Patriot Bond: diterbitkan DIM 22 Oktober 2025, realisasi Rp51,75 triliun (target Rp50 triliun), kupon 2% flat/tahun.
 - Total aset konsolidasi: Rp11.607 triliun per 31 Desember 2025 (+5% dari 31 Maret 2025); ekuitas Rp2.980 triliun (+5,6%).
@@ -74,6 +75,18 @@ Danantara memegang perusahaan-perusahaan yang menyentuh hidup sehari-hari anak m
 - Kampung Haji Indonesia di Makkah: Danantara membeli hotel 1.461 kamar + lahan ±5,4 ha; 13 tower masih tahap desain.
 - Proyek: 6 proyek hilirisasi Danantara senilai US$7 miliar di 13 lokasi (groundbreaking 6 Februari 2026); PSEL Danantara Bekasi (Rp3 triliun) dan Bogor Raya 1 (Rp2,8 triliun, target operasi 2028).
 - Eks konsesi RAPP: PT Garuda Adidaya Nusantara (99% dimiliki PT Danantara Asset Management) ditunjuk pengelola sementara kawasan 338.536 ha eks PBPH RAPP di Riau (SK Menhut 971/2026, 19 Nov 2026); penunjukan ini bukan akuisisi (penegasan COO Danantara, 26 Nov 2026).
+
+## Dasar hukum dan struktur kepemilikan
+
+- **UUD 1945 Pasal 33** — cabang-cabang produksi yang penting bagi negara dan menguasai hajat hidup orang banyak dikuasai oleh negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat; konsideran UU 16/2025 merujuk pasal ini sebagai landasan pengelolaan BUMN sebagai kepanjangan tangan negara.
+- **UU 1/2025** (Perubahan Ketiga atas UU 19/2003 tentang BUMN) — undang-undang kelahiran Danantara: membentuk Badan Pengelola Investasi Daya Anagata Nusantara sebagai badan pengelola BUMN, memisahkan fungsi operasional dan investasi negara dari kementerian.
+- **UU 16/2025** (Perubahan Keempat atas UU 19/2003, disahkan dan diundangkan 6 Oktober 2025, Lembaran Negara 162/2025) — Kementerian BUMN berubah menjadi Badan Pengaturan BUMN (BP BUMN), lembaga pemerintah regulator BUMN yang bertanggung jawab kepada Presiden. Fungsi dipisah: BP BUMN merumuskan, mengatur, mengawasi, dan mengoordinasikan kebijakan pengelolaan BUMN; Danantara mengelola bisnis, dividen, investasi, dan holding BUMN.
+- **PP 10/2025 sebagaimana diubah dengan PP 19/2026** (8 April 2026, Lembaran Negara 39/2026) — organisasi dan tata kelola Danantara; perubahan 2026 menyesuaikan UU 16/2025: memperjelas kewenangan Danantara dan Dewan Pengawas, rencana kerja dan anggaran tahunan, serta pengaturan holding investasi dan holding operasional.
+- **Keppres 30/2025** — pengangkatan awal Dewan Pengawas dan Badan Pelaksana Danantara (Februari 2025, bersamaan dengan PP 10/2025 dan peluncuran 24 Februari 2025).
+
+Struktur kepemilikan saham BUMN menurut UU 16/2025: Negara Republik Indonesia memegang **1% saham Seri A Dwiwarna melalui Kepala BP BUMN** — saham dengan hak istimewa dalam keputusan penting perusahaan — dan **99% saham Seri B melalui Danantara**, menjadikannya pemegang saham mayoritas secara ekonomi. Pengecualian: 1% Seri A Dwiwarna pada Holding Investasi dan Holding Operasional dialihkan kepada Danantara (Pasal 94F, paling lambat tiga bulan sejak UU 16/2025 berlaku). Dividen atas Seri A Dwiwarna dapat dikelola langsung BP BUMN setelah persetujuan Presiden (Pasal 4C ayat 2); dividen atas saham Danantara dikelola Danantara sesuai porsi kepemilikannya dan antara lain dipakai untuk perubahan penyertaan modal serta reinvestasi, bukan disetor langsung ke APBN.
+
+Danantara membentuk holding investasi (pengelolaan dividen dan pemberdayaan aset BUMN; dalam praktik PT Danantara Investment Management/DIM) dan holding operasional (dalam praktik PT Danantara Asset Management/DAM) yang menaungi BUMN; PP 19/2026 membuka kemungkinan membentuk lebih dari satu holding investasi dan holding operasional. BUMN tetap berbentuk perseroan terbatas di bawah UU Perseroan Terbatas, tetapi Danantara menetapkan kebijakan strategis/garis besar di bidang akuntansi dan keuangan; pengembangan dan investasi; operasi dan pengadaan barang/jasa; teknologi informasi; sumber daya manusia; manajemen risiko dan pengendalian internal; hukum dan kepatuhan; tanggung jawab sosial dan lingkungan; serta ESG. Untuk direksi dan komisaris BUMN, Danantara mengusulkan calon kepada BP BUMN.
 
 ## Kronologi
 
@@ -174,7 +187,14 @@ Danantara Indonesia mengumumkan pada Selasa, 1 Desember 2026, bahwa Pandu Patria
 - Danantara Indonesia — https://www.danantaraindonesia.co.id/media-center/press-releases/pandu-sjahrir-concludes-service-danantara — 1 Desember 2026 (Pandu selesai bertugas efektif 30 November 2026; DIM dipimpin langsung Rosan Roeslani)
 - Reuters — https://www.reuters.com/markets/asia/sovereign-fund-danantara-indonesias-chief-investment-officer-steps-down-2026-12-01/ — 1 Desember 2026 (Pandu mundur kurang dari sepekan setelah raker Komisi XI 24 November 2026)
 
+- UU 16/2025 tentang Perubahan Keempat atas UU 19/2003 tentang BUMN — https://peraturan.info/uu/2025/16/isi — disahkan/diundangkan 6 Oktober 2025, LN 162/2025 (Pasal 1: 1% Seri A Dwiwarna via Kepala BP BUMN, 99% Seri B via Badan; Pasal 4C dividen Seri A; Pasal 94F pengalihan Seri A holding ke Danantara)
+- PP 19/2026 tentang Perubahan atas PP 10/2025 tentang Organisasi dan Tata Kelola BPI Danantara — https://literasihukum.com/peraturan/349414/peraturan-pemerintah-pp-nomor-19-tahun-2026-perubahan-atas-peraturan-pemerintah-nomor-10-tahun-2025-tentang-organisasi-dan-tata-kelola-badan-pengelola-investasi-daya-anagata-nusantara — 8 April 2026, LN 39/2026
+- Deloitte, Client Alert Agustus 2026 — https://www.deloitte.com/content/dam/assets-zone1/southeast-asia/en/docs/services/legal/2026/sea-id-legal-client-alert-aug2026-1st-edition-en.pdf — 21 Agustus 2026 (kewenangan Danantara menurut PP 19/2026, daftar kebijakan strategis, holding lebih dari satu)
+- Bagus Enrico & Partners — https://www.bagusenrico.com/legal-insight/the-enactment-of-law-no--16-of-2025--key-changes-in-the-fourth-amendment-of-soe-law — (BP BUMN regulator tunggal, pemisahan fungsi, struktur 1%/99%)
+
 ## Catatan presisi
+
+- **Dasar hukum (21/12/2026):** PP 19/2026 adalah *perubahan* atas PP 10/2025, bukan peraturan pendamping — tulis "PP 10/2025 sebagaimana diubah dengan PP 19/2026", bukan "jo.". Struktur 1% Seri A / 99% Seri B adalah ketentuan UU 16/2025; pengecualiannya, Seri A pada Holding Investasi dan Holding Operasional dialihkan ke Danantara (Pasal 94F), dan dividen Seri A dapat dikelola BP BUMN setelah persetujuan Presiden (Pasal 4C ayat 2) — jadi jangan tulis seluruh dividen BUMN mengalir ke Danantara. Keppres 30/2025 adalah pengangkatan awal Februari 2025; susunan pengurus sudah berubah sejak itu (antara lain CIO Pandu Patria Sjahrir mundur efektif 30 November 2026). Nama PT Danantara Investment Management (DIM) dan PT Danantara Asset Management (DAM) adalah wujud praktik holding investasi/operasional dalam pemberitaan dan dokumen Danantara; UU/PP memakai istilah generik Holding Investasi dan Holding Operasional.
 
 - **Laba Rp259,6 triliun adalah angka proforma 12 bulan** (disetahunkan dari 9 bulan April–Desember 2025). Angka auditan periode konsolidasi sebenarnya: laba bersih Rp203,4 triliun, EBITDA Rp552,5 triliun. Danantara baru diluncurkan Maret 2025, sehingga periode operasional efektif 2025 hanya sembilan bulan. Jangan tulis Rp259,6 triliun sebagai laba auditan setahun penuh tanpa kualifikasi proforma.
 - **Laba konsolidasi adalah laba seluruh BUMN**, bukan laba dari investasi baru Danantara. Rosan mengakui 90% laba berasal dari hanya 6 BUMN. Angka Rp800 miliar adalah proyeksi laba khusus DIM untuk 2026 — jangan dibandingkan langsung dengan laba konsolidasi 2025 seolah satu kesatuan yang sama.
