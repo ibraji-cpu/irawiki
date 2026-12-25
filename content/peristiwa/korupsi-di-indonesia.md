@@ -2,7 +2,7 @@
 title: "Korupsi di Indonesia"
 description: 'Ringkasan sistemik korupsi di Indonesia pasca-reformasi 1998: kelahiran KPK, pasang surut pemberantasan, dan pola perkara besar.'
 date: 2026-10-15
-updated: '2026-12-09'
+updated: '2026-12-22'
 aliases:
   - Korupsi Indonesia
   - Tindak Pidana Korupsi di Indonesia
@@ -69,9 +69,23 @@ sumber:
     tanggal: "2026-12-09"
   - url: "https://www.ppatk.go.id/news/read/1649/dukungan-presiden-prabowo-subianto-kerja-nyata-ppatk-menjaga-indonesia.html"
     tanggal: "2026-08-26"
+  - url: "https://www.bbc.com/indonesia/articles/crjee30xxxwvo"
+    tanggal: "2026-12-22"
+  - url: "https://www.cna.id/indonesia/yaqut-cholil-qoumas-vonis-korupsi-kuota-haji-54581"
+    tanggal: "2026-12-22"
+  - url: "https://suarkabar.id/eks-menag-yaqut-dihukum-6-tahun-korupsi-kuota-haji"
+    tanggal: "2026-12-22"
+  - url: "https://sumbarsatu.com/berita/36220-eks-menag-yaqut-divonis-6-tahun-penjara-korupsi-kuota-haji-rugikan-negara-rp622-miliar"
+    tanggal: "2026-12-22"
+  - url: "https://www.terasjakarta.id/hakim-skema-kuota-haji-yaqut"
+    tanggal: "2026-12-22"
+  - url: "https://periskop.id/hukum/20261222/cederai-kepercayaan-umat-jadi-hal-memberatkan-program-haji-ramah-lansia-ringankan-vonis-yaqut"
+    tanggal: "2026-12-22"
+  - url: "https://afu.id/hukum-kriminal/bukan-hanya-yaqut-ini-dua-mantan-menteri-agama-yang-juga-dipenjara-karena-korupsi-haji"
+    tanggal: "2026-12-22"
 kategori: hukum-dan-pertanahan
-last_updated: "2026-12-09"
-last_verified: "2026-12-20"
+last_updated: "2026-12-22"
+last_verified: "2026-12-24"
 ---
 
 # Korupsi di Indonesia
@@ -88,6 +102,8 @@ Dari empat entri itu, hanya satu yang menyentuh warga secara langsung dan bisa d
 
 Angka-angkanya juga tidak boleh dibaca sebagai anggaran yang berpindah. Rp2,3 triliun adalah kerugian negara yang ditetapkan pengadilan untuk proyek 2011–2013, Rp32,48 miliar adalah suap yang diterima seorang menteri, dan Rp5,47 miliar adalah total nilai barang bukti yang disita KPK dalam perkara BNPB per pengumuman 17 Oktober 2026 (termasuk uang tunai Rp3,35 miliar; hitungan awal tunai Rp1,4 miliar sempat diralat menjadi Rp3,3 miliar pada 14 Oktober) — tiga jenis angka dari tiga perkara berbeda. Halaman tidak menelusuri pos anggaran mana pun, jadi pernyataan bahwa layanan sekolah, jalan, atau kesehatan otomatis berkurang tidak punya dasar di sini. Yang bisa dipegang pembaca muda: pola pengadaan dan penyaluran dana bantuan yang berulang, dan perbedaan tegas antara perkara yang sudah divonis dan yang masih penyidikan.
 
+Perkara kuota haji menunjukkan bentuk korupsi yang korbannya bisa ditunjuk lebih konkret daripada perkara pengadaan: 8.400 kursi yang menurut majelis hakim seharusnya memperpendek antrean jemaah haji reguler beralih ke jalur khusus yang diisi di luar urutan pendaftaran nasional dengan biaya percepatan. Relevansinya bagi anak muda bukan pada usia jemaah yang tergeser — halaman ini tidak memuat data usia mereka — melainkan pada cara akses ke layanan publik yang langka dan antreannya bertahun-tahun dapat dialihkan dari urutan resmi ke kemampuan membayar, sementara pejabat yang menetapkan pengalihan itu dapat tetap dipidana meski tidak terbukti menerima uang pribadi, karena unsur yang terpenuhi adalah memperkaya orang lain atau korporasi.
+
 ## Fakta kunci
 
 - **Dasar lembaga:** UU Nomor 30 Tahun 2002, disahkan 27 Desember 2002, membentuk KPK.
@@ -97,6 +113,8 @@ Angka-angkanya juga tidak boleh dibaca sebagai anggaran yang berpindah. Rp2,3 tr
 - **OTT BNPB:** 13 Oktober 2026, 5 tersangka ditetapkan 14 Oktober 2026.
 - **Sitaan perkara BNPB:** total barang bukti Rp5,47 miliar per pengumuman KPK 17 Oktober 2026.
 - **Data PPATK Januari–November 2026:** nominal dugaan tindak pidana korupsi Rp25,92 triliun dari total Rp604,36 triliun; pertambangan Rp209,51 triliun, perpajakan Rp183,77 triliun, kepabeanan Rp67,17 triliun (rilis PPATK 9 Desember 2026). Nominal dugaan dalam produk intelijen keuangan, bukan kerugian negara atau putusan pengadilan.
+
+- **Vonis kuota haji 22 Desember 2026:** mantan Menteri Agama Yaqut Cholil Qoumas divonis 6 tahun penjara dan denda Rp300 juta subsider 100 hari kurungan; kerugian negara Rp622,09 miliar menurut pemeriksaan investigatif BPK; 8.400 dari 20.000 kuota tambahan 2024 dinilai beralih dari jatah haji reguler ke haji khusus. Vonis tingkat pertama, belum berkekuatan hukum tetap, kuasa hukum menyatakan akan banding.
 
 ## Kronologi
 
@@ -222,14 +240,32 @@ Komposisi itu berbeda dari tahun-tahun sebelumnya menurut data PPATK yang sama: 
 
 Presisi: seluruh angka di atas adalah nominal dugaan tindak pidana yang teridentifikasi dalam produk intelijen keuangan PPATK, bukan kerugian negara, bukan nilai pajak atau bea yang terbukti tidak dibayar, bukan hasil sitaan, dan bukan putusan pengadilan. PPATK tidak merinci jumlah kasus, tersangka, atau status penegakan hukum per kategori dalam rilis ini, sehingga komposisi nominal tidak dapat dibaca sebagai ukuran naik-turunnya kejahatan itu sendiri. Angka 98,7 persen yang beredar dalam pemberitaan adalah capaian jumlah produk (1.256 produk Januari–November 2026 dibanding 1.273 produk sepanjang 2025), bukan perbandingan nominal; nominal 2025 sebesar Rp2.084,57 triliun.
 
+### 2026-12-22 — Yaqut divonis 6 tahun penjara dalam korupsi kuota haji; Gus Alex 6 tahun, Ismail Adham 3 tahun, Asrul Azis Taba 2 tahun
+
+Majelis Hakim Pengadilan Tindak Pidana Korupsi (Tipikor) pada Pengadilan Negeri Jakarta Pusat, diketuai Ni Kadek Susantiani, menyatakan mantan Menteri Agama Yaqut Cholil Qoumas terbukti secara sah dan meyakinkan bersalah melakukan tindak pidana korupsi secara bersama-sama dalam pengelolaan kuota haji tambahan 2023–2024, dan menjatuhkan pidana penjara enam tahun serta denda Rp300 juta subsider 100 hari kurungan, Selasa, 22 Desember 2026. Ketentuan yang dinyatakan dilanggar adalah Pasal 603 juncto Pasal 20 huruf c Undang-Undang Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana juncto Pasal 18 Undang-Undang Nomor 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi. Vonis itu lebih ringan dari tuntutan jaksa penuntut umum Komisi Pemberantasan Korupsi (KPK) sebesar tujuh tahun enam bulan penjara.
+
+Pokok perkaranya adalah pembagian 20.000 kuota haji tambahan tahun 2024 menjadi 10.000 untuk haji reguler dan 10.000 untuk haji khusus. Undang-Undang Nomor 8 Tahun 2019 tentang Penyelenggaraan Ibadah Haji dan Umrah membatasi porsi haji khusus sebesar 8 persen, sehingga dengan batas itu jemaah reguler semestinya mendapat 18.400 kursi dan haji khusus 1.600 kursi; majelis hakim menilai 8.400 kuota yang seharusnya menjadi bagian haji reguler dan dikelola negara beralih menjadi kuota haji khusus. Menurut majelis, skema 50:50 itu tidak berasal dari jalur teknis Direktorat Jenderal Penyelenggaraan Haji dan Umrah: Panitia Kerja dan Rapat Kerja Komisi VIII DPR bersama Menteri Agama pada 27 November 2023 justru menetapkan proporsi 92:8. Gagasan 50:50 dinilai muncul di lingkungan menteri dan staf khususnya, lalu disampaikan Yaqut kepada Direktur Jenderal Hilman Latief dengan menyebut adanya arahan Presiden; majelis menyatakan tidak menemukan bukti yang mendukung klaim arahan Presiden itu selain keterangan Yaqut sebagai terdakwa. Penetapan itu kemudian dituangkan melalui Nota Kesepahaman tertanggal 8 Januari 2024 dan Keputusan Menteri Agama yang dibubuhi tanggal mundur tanpa didasari kajian. Pengisian kuota di luar urutan pendaftaran nasional itu membuka jalan bagi jemaah berangkat tanpa masa tunggu dengan biaya percepatan US$2.000 sampai US$7.200 per kursi.
+
+Kerugian keuangan negara dalam perkara ini sebesar Rp622.090.207.166,41 berdasarkan pemeriksaan investigatif Badan Pemeriksa Keuangan (BPK), terdiri atas tiga komponen: selisih penerimaan dan pengeluaran Penyelenggara Ibadah Haji Khusus (PIHK) dalam penyelenggaraan haji 2024 untuk jemaah yang dinilai tidak berhak berangkat sebesar Rp438,22 miliar; penerimaan PIHK dari penjualan kuota petugas haji khusus tahun 2024 sebesar Rp39,95 miliar; dan penerimaan biaya percepatan pengisian kuota haji khusus tambahan tahun 2023 dan 2024 sebesar Rp143,92 miliar. Menurut majelis, kerugian itu bukan karena kuota hilang atau tidak digunakan, melainkan karena kuota yang memiliki nilai ekonomi dan seharusnya dikelola negara beralih secara tidak sah kepada penyelenggara haji khusus.
+
+Majelis hakim menyatakan tidak terdapat cukup bukti bahwa Yaqut menerima keuntungan pribadi dari pengaturan itu, sehingga ia tidak dibebani pidana tambahan pembayaran uang pengganti. Alokasi US$201.500 yang dicantumkan atas nama Yaqut dalam skema pembagian biaya percepatan dinyatakan tidak diperhitungkan sebagai perolehan terdakwa karena saksi Ridwan Kurniawan mencabut keterangannya dan tidak terdapat cukup bukti uang itu nyata-nyata diterima Yaqut; dugaan penerimaan US$271.500 dalam dakwaan jaksa juga dinyatakan tidak terbukti diterima. Meski demikian, majelis menilai unsur memperkaya orang lain atau korporasi tetap terpenuhi karena kebijakan itu membuka kesempatan bagi PIHK, pegawai Kementerian Agama, dan pihak terkait lain memperoleh keuntungan. Keadaan yang memberatkan antara lain perbuatan dilakukan saat Yaqut menjabat Menteri Agama dan menghilangkan hak jemaah haji reguler yang bertahun-tahun menunggu giliran keberangkatan; keadaan yang meringankan antara lain tidak terungkapnya aliran dana kepada terdakwa, belum pernah dihukum, dan gagasan program Haji Ramah Lanjut Usia. Majelis juga menegaskan kesalahan tata kelola dalam perkara ini tidak membatalkan keabsahan ibadah haji jemaah yang sudah berangkat.
+
+Pada hari yang sama, majelis hakim juga menjatuhkan hukuman kepada tiga terdakwa lain: mantan staf khusus Menteri Agama Ishfah Abidal Aziz alias Gus Alex enam tahun penjara, denda Rp300 juta subsider 100 hari, dan pidana tambahan uang pengganti sebesar US$192.500 dan Rp100 juta yang setelah dikurangi uang yang telah dikembalikan tersisa US$71.000 yang harus dibayar; Direktur Operasional PT Makassar Toraja (Maktour) Ismail Adham tiga tahun penjara dan denda Rp300 juta subsider 100 hari; serta Ketua Umum Asosiasi Kesthuri Asrul Azis Taba dua tahun penjara dan denda Rp300 juta subsider 100 hari. Kuasa hukum Yaqut menyatakan keberatan atas sejumlah pertimbangan majelis hakim dan berencana mengajukan banding, termasuk soal klaim arahan Presiden ke-7 RI Joko Widodo yang menurut kubu Yaqut telah dihadirkan melalui rekaman video dalam persidangan.
+
+Presisi: ini vonis pengadilan tingkat pertama — belum berkekuatan hukum tetap. Yaqut dan jaksa sama-sama menyatakan pikir-pikir di hadapan majelis, kuasa hukum Yaqut menyatakan akan mengajukan banding, dan jaksa KPK mempunyai waktu tujuh hari untuk menentukan langkah hukum. Klaim arahan Presiden ditulis sebagai klaim pihak Yaqut yang ditolak majelis karena tidak didukung bukti selain keterangan terdakwa, bukan sebagai fakta bahwa arahan itu ada atau tidak ada di luar persidangan.
+
 ## Pola Umum
 
-Kasus-kasus di atas memperlihatkan pola berulang: (1) korupsi pengadaan barang/jasa dengan melibatkan pejabat pembuat komitmen dan pihak swasta rekanan; (2) suap perizinan di sektor agraria/pertanahan; (3) penyelewengan dana bantuan — baik bansos maupun dana kebencanaan — yang mestinya untuk masyarakat terdampak; (4) dalam data intelijen keuangan PPATK, nominal dugaan tindak pidana yang teridentifikasi tidak lagi terkonsentrasi pada korupsi: pada Januari–November 2026 kategori terbesar adalah pertambangan, disusul perpajakan dan kepabeanan, sedangkan korupsi berada di urutan kelima — komposisi identifikasi, bukan vonis dan bukan kerugian negara.
+Kasus-kasus di atas memperlihatkan pola berulang: (1) korupsi pengadaan barang/jasa dengan melibatkan pejabat pembuat komitmen dan pihak swasta rekanan; (2) suap perizinan di sektor agraria/pertanahan; (3) penyelewengan dana bantuan — baik bansos maupun dana kebencanaan — yang mestinya untuk masyarakat terdampak; (4) dalam data intelijen keuangan PPATK, nominal dugaan tindak pidana yang teridentifikasi tidak lagi terkonsentrasi pada korupsi: pada Januari–November 2026 kategori terbesar adalah pertambangan, disusul perpajakan dan kepabeanan, sedangkan korupsi berada di urutan kelima — komposisi identifikasi, bukan vonis dan bukan kerugian negara; (5) pengalihan alokasi layanan publik yang langka: dalam perkara kuota haji tambahan 2024, diskresi pembagian kuota dipakai melampaui batas undang-undang (50 persen untuk haji khusus dari batas 8 persen), menggeser 8.400 kursi dari antrean reguler ke jalur khusus berbayar, dan memperkaya penyelenggara serta pihak terkait meski menteri yang menetapkannya tidak terbukti menerima keuntungan pribadi — pola yang berbeda dari suap langsung, karena yang dijual adalah urutan akses. Perkara ini juga menjadikan Yaqut Menteri Agama ketiga yang divonis penjara dalam perkara terkait penyelenggaraan haji, sesudah Said Agil Husin Al Munawar (divonis 5 tahun pada 7 Februari 2006 dalam perkara Dana Abadi Umat dan Biaya Penyelenggaraan Ibadah Haji) dan Suryadharma Ali (divonis 6 tahun pada 11 Januari 2016 dalam perkara penyelenggaraan haji 2010–2013, diperberat menjadi 10 tahun di tingkat banding pada Juni 2016); objek penyimpangan ketiga perkara itu berbeda, yang berulang adalah pengelolaan dana dan penyelenggaraan haji di Kementerian Agama sebagai titik rawan.
 
 ## Aktor yang Terlibat
 
 - [[kpk|Komisi Pemberantasan Korupsi (KPK)]] — lembaga penegak utama pemberantasan korupsi sejak 2002/2003
 - Pusat Pelaporan dan Analisis Transaksi Keuangan (PPATK) — lembaga intelijen keuangan; data nominal dugaan tindak pidana per kategori (9 Desember 2026)
+- Yaqut Cholil Qoumas — Menteri Agama 2020–2024; divonis 6 tahun penjara dalam perkara kuota haji tambahan 2023–2024 (22 Desember 2026, belum berkekuatan hukum tetap)
+- [[ishfah-abidal-aziz|Ishfah Abidal Aziz]] — mantan staf khusus Menteri Agama; divonis 6 tahun penjara dan uang pengganti tersisa US$71.000 yang harus dibayar dalam perkara yang sama
+- Ismail Adham — Direktur Operasional PT Makassar Toraja (Maktour); divonis 3 tahun penjara dalam perkara yang sama
+- Asrul Azis Taba — Ketua Umum Asosiasi Kesthuri; divonis 2 tahun penjara dalam perkara yang sama
 
 ## Peristiwa Terkait
 
@@ -268,9 +304,24 @@ Kasus-kasus di atas memperlihatkan pola berulang: (1) korupsi pengadaan barang/j
 - PPATK, "Keadilan Tidak Berhenti pada Pemidanaan, PPATK Dorong Pemulihan Hak Korban Kejahatan" (siaran pers B/010/HM.01/3.1/XII/2026) — https://www.ppatk.go.id/siaran_pers/read/1722/keadilan-tidak-berhenti-pada-pemidanaan-ppatk-dorong-pemulihan-hak-korban-kejahatan.html — 9 Desember 2026
 - PPATK, "Dukungan Presiden Prabowo Subianto, Kerja Nyata PPATK Menjaga Indonesia" — https://www.ppatk.go.id/news/read/1649/dukungan-presiden-prabowo-subianto-kerja-nyata-ppatk-menjaga-indonesia.html — 26 Agustus 2026 (dasar kalimat presisi bahwa nominal indikasi tidak serta-merta merupakan kerugian negara atau hasil kejahatan yang disita)
 
+- BBC News Indonesia, "Eks Menag Yaqut Cholil Qoumas divonis enam tahun penjara dan denda Rp300 juta – Mengapa institusi agama tidak kebal korupsi?" — https://www.bbc.com/indonesia/articles/crjee30xxxwvo — 22 Desember 2026 (sumber awal kiriman user; pertimbangan hakim dikutip BBC lewat Detik, dan versi yang dibaca belum memuat vonis tiga terdakwa lain serta rencana banding)
+- CNA Indonesia, "Eks Menag Yaqut Divonis 6 Tahun Penjara dalam Kasus Korupsi Kuota Haji" — https://www.cna.id/indonesia/yaqut-cholil-qoumas-vonis-korupsi-kuota-haji-54581 — 22 Desember 2026 (amar, batas 8 persen, alokasi US$201.500 tidak diperhitungkan sebagai perolehan terdakwa, dasar penilaian kerugian negara)
+- SuarKabar.id, "Eks Menag Yaqut Dihukum 6 Tahun meski Tak Terbukti Menerima Uang Kuota Haji" — https://suarkabar.id/eks-menag-yaqut-dihukum-6-tahun-korupsi-kuota-haji — 22 Desember 2026 (pasal yang dilanggar, 8.400 kuota tergeser, komponen kerugian negara, vonis tiga terdakwa lain, rencana banding)
+- Sumbarsatu.com, "Eks Menag Yaqut Divonis 6 Tahun Penjara, Korupsi Kuota Haji Rugikan Negara Rp622 Miliar" — https://sumbarsatu.com/berita/36220-eks-menag-yaqut-divonis-6-tahun-penjara-korupsi-kuota-haji-rugikan-negara-rp622-miliar — 22 Desember 2026 (kerugian negara persis Rp622.090.207.166,41 dan tiga komponennya, US$271.500 tidak terbukti diterima)
+- TerasJakarta.id, "Hakim Tetapkan Skema Kuota Haji 50 Banding 50 Keputusan Yaqut" — https://www.terasjakarta.id/hakim-skema-kuota-haji-yaqut — 22 Desember 2026 (proporsi 92:8 hasil Panja/Raker Komisi VIII 27 November 2023, klaim arahan Presiden hanya bertumpu pada keterangan terdakwa, Nota Kesepahaman 8 Januari 2024 dan Keputusan Menteri Agama bertanggal mundur)
+- Periskop.id, "Cederai Kepercayaan Umat Jadi Hal Memberatkan, Program Haji Ramah Lansia Ringankan Vonis Yaqut" — https://periskop.id/hukum/20261222/cederai-kepercayaan-umat-jadi-hal-memberatkan-program-haji-ramah-lansia-ringankan-vonis-yaqut — 22 Desember 2026 (keadaan memberatkan dan meringankan)
+- AFU.id, "Bukan Hanya Yaqut, Ini Dua Mantan Menteri Agama yang Juga Dipenjara karena Korupsi Haji" — https://afu.id/hukum-kriminal/bukan-hanya-yaqut-ini-dua-mantan-menteri-agama-yang-juga-dipenjara-karena-korupsi-haji — 22 Desember 2026 (Said Agil Husin Al Munawar divonis 5 tahun 7 Februari 2006; Suryadharma Ali divonis 6 tahun 11 Januari 2016, diperberat 10 tahun di banding Juni 2016)
+- Undang-Undang Nomor 8 Tahun 2019 tentang Penyelenggaraan Ibadah Haji dan Umrah (batas porsi haji khusus 8 persen; kewenangan Menteri Agama menetapkan kuota haji pada Pasal 8 ayat (2) sebagaimana dirujuk majelis hakim).
+
 ## Catatan presisi
 
 - Status hukum mengikuti pernyataan resmi: yang "diamankan" dalam OTT belum tentu menjadi tersangka; yang menjadi tersangka belum tentu divonis bersalah.
 - Entri kronologi dapat ditambah seiring munculnya kasus baru yang terverifikasi; setiap penambahan wajib mencantumkan sumber.
 - Nominal PPATK (mis. korupsi Rp25,92 triliun dan pajak-kepabeanan Rp250,94 triliun, Januari–November 2026) adalah nominal dugaan tindak pidana dalam produk intelijen keuangan. Jenis angkanya berbeda dari kerugian negara yang ditetapkan pengadilan, nilai suap yang diterima, dan nilai barang bukti yang disita pada entri-entri lain di halaman ini; jangan dijumlahkan atau diperbandingkan seolah satu jenis.
 - Komposisi kategori PPATK berubah antar-tahun (korupsi sekitar 67,4 persen pada 2024; perpajakan dan pertambangan 69,7 persen pada 2025; korupsi urutan kelima pada Januari–November 2026). Tanpa rincian jumlah kasus per kategori, perubahan komposisi ini tidak membuktikan korupsi menurun atau kejahatan pajak meningkat; ia mencatat apa yang teridentifikasi dalam produk intelijen PPATK pada periode tersebut.
+- Vonis Yaqut dan tiga terdakwa lain pada 22 Desember 2026 adalah putusan pengadilan tingkat pertama dan belum berkekuatan hukum tetap; kuasa hukum Yaqut menyatakan akan mengajukan banding. Jangan tulis keempatnya sebagai terpidana final sebelum upaya hukum selesai.
+- Dua angka dolar dalam perkara kuota haji adalah dua hal berbeda dan jangan digabungkan: US$271.500 adalah dugaan penerimaan Yaqut dalam dakwaan jaksa yang dinyatakan majelis hakim tidak terbukti diterima, sedangkan US$201.500 adalah alokasi atas nama Yaqut dalam skema pembagian biaya percepatan yang dinyatakan tidak diperhitungkan sebagai perolehan terdakwa. Keduanya bukan jumlah yang diterima Yaqut.
+- Kerugian negara Rp622,09 miliar adalah hasil pemeriksaan investigatif BPK atas nilai kuota yang beralih dari penguasaan negara ke penyelenggara haji khusus, penjualan kuota petugas, dan biaya percepatan — bukan uang yang diterima para terdakwa, bukan kuota yang hilang secara fisik, dan bukan pos APBN yang berpindah. Jenis angkanya berbeda dari nominal dugaan PPATK dan nilai suap pada entri lain di halaman ini.
+- Angka kuota yang dipakai halaman ini adalah 20.000 kuota tambahan 2024 yang dibagi 10.000/10.000 dan 8.400 kursi yang tergeser dari jatah reguler (10.000 dikurangi batas 8 persen sebesar 1.600). Angka 10.093 dan 10.293 yang muncul tidak konsisten dalam satu pemberitaan tidak dipakai karena selisihnya tidak dijelaskan sumber itu.
+
+---
