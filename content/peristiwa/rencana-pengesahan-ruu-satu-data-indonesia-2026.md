@@ -1,13 +1,19 @@
 ---
-title: "Rencana Pengesahan RUU Satu Data Indonesia"
-description: RUU Satu Data Indonesia (17 bab, 138 pasal) ditargetkan disahkan 6 Oktober 2026; mengatur Badan Satu Data Indonesia sebagai orkestrator tata kelola data.
+title: "UU Satu Data Indonesia Disahkan dan Diundangkan"
+description: UU Nomor 28 Tahun 2026 tentang Satu Data Indonesia (20 bab, 141 pasal) disahkan DPR 6 Oktober 2026, ditetapkan dan diundangkan 3 November 2026; mengatur Data Dasar Nasional dan Penyelenggara SDI yang bertanggung jawab kepada Presiden.
 date: 2026-10-05
-updated: '2026-10-20'
+updated: '2026-12-26'
 tags:
 - peristiwa
 entity_type: peristiwa
 entity_id: "rencana-pengesahan-ruu-satu-data-indonesia-2026"
 sumber:
+  - judul: "Undang-Undang Nomor 28 Tahun 2026 tentang Satu Data Indonesia (salinan resmi, JDIH DPR)"
+    tanggal: "2026-11-03"
+  - judul: "DPR RI Sahkan UU Satu Data Indonesia, Menteri Bappenas: Tonggak Baru Kedaulatan Data Nasional (data.go.id)"
+    tanggal: "2026-10-06"
+  - judul: "UU No. 28 Tahun 2026 tentang Satu Data Indonesia (JDIH BPK)"
+    tanggal: "2026-11-03"
   - judul: "Kikis Ego Sektoral Antarlembaga, DPR Targetkan RUU Satu Data Indonesia Disahkan Pekan Depan"
     tanggal: "2026-10-04"
   - judul: "RUU Satu Data Indonesia Segera Disahkan, Badan Baru Siap Bongkar Ego Sektoral"
@@ -31,7 +37,7 @@ tanggal:
 lokasi:
 - "Gedung DPR RI, Senayan, Jakarta"
 
-status_hukum_politik: "Rancangan undang-undang — target disahkan pada paripurna 6 Oktober 2026 (belum disahkan saat entry ditulis)"
+status_hukum_politik: "Undang-undang berlaku — UU Nomor 28 Tahun 2026, ditetapkan dan diundangkan 3 November 2026 (LN 2026 Nomor 183, TLN 7223), berlaku sejak diundangkan (Pasal 141)"
 
 kategori_isu:
 - "tata kelola data"
@@ -47,31 +53,35 @@ peristiwa_terkait: []
 confidence: 5
 risiko_editorial: "rendah"
 kategori: aturan-main-demokrasi
-last_updated: "2026-10-20"
-last_verified: "2026-10-04"
+last_updated: "2026-12-26"
+last_verified: "2026-12-26"
 ---
 
-# Rencana Pengesahan RUU Satu Data Indonesia
+# UU Satu Data Indonesia Disahkan dan Diundangkan
 
 ## Ringkasan
 
-> **Ringkasan Topik:** DPR RI menargetkan pengesahan RUU Satu Data Indonesia (17 bab, 138 pasal) menjadi undang-undang pada rapat paripurna Selasa, 6 Oktober 2026. RUU ini mengatur pembentukan Badan Satu Data Indonesia (BSDI) sebagai orkestrator tata kelola data nasional.
+> **Ringkasan Topik:** DPR RI mengesahkan RUU Satu Data Indonesia pada rapat paripurna Selasa, 6 Oktober 2026. Undang-undang ini ditetapkan dan diundangkan sebagai UU Nomor 28 Tahun 2026 pada 3 November 2026 (20 bab, 141 pasal), berlaku sejak diundangkan, dan mencabut ketentuan penyelenggaraan Satu Data Indonesia sebelumnya, termasuk Peraturan Presiden Nomor 39 Tahun 2019.
 
 ## Apa relevansinya dengan anak muda?
 
-Sampai halaman ini diperbarui, yang ada masih rancangan, bukan hak atau kewajiban yang berlaku. DPR menargetkan pengesahan RUU Satu Data Indonesia pada rapat paripurna 6 Oktober 2026, dan status hukum yang tercatat masih "belum disahkan saat entry ditulis" — bagian Dampak Langsung halaman ini bahkan menyebut "belum ada" dengan alasan yang sama. Bagi warga muda, artinya belum ada satu pun kewajiban baru yang menempel pada mereka, dan belum ada dasar menyebut perlakuan atas data mereka sudah berubah.
+Sejak 3 November 2026 yang berlaku bukan lagi rancangan: UU Nomor 28 Tahun 2026 tentang Satu Data Indonesia sudah diundangkan dan berlaku sejak tanggal itu juga (Pasal 141). Tata kelola data nasional naik kelas dari Peraturan Presiden ke undang-undang. Bagi warga muda, yang berubah adalah aturan main atas data yang dipegang negara tentang mereka: data antarinstansi kini wajib mengikuti standar, metadata, kode referensi, dan data induk yang sama, dan ada Data Dasar Nasional (DDN) yang menjadi rujukan utama dan wajib digunakan dalam perencanaan, pelaksanaan, dan evaluasi pembangunan — termasuk distribusi bantuan sosial.
 
-Yang bisa dijelaskan hanyalah bentuk rancangannya. RUU ini menaikkan tata kelola data dari Peraturan Presiden ke undang-undang dan membentuk Badan Satu Data Indonesia sebagai orkestrator — koordinatif, normatif, fasilitatif — bukan pemilik data, dengan interoperabilitas yang dirancang tanpa sentralisasi kepemilikan. Kalau disahkan dalam bentuk itu, yang berpindah adalah kewenangan mengoordinasikan dan menghubungkan data antarinstansi, bukan kepemilikan data ke satu badan. Bagi warga yang catatan datanya tersebar di lebih dari satu instansi, termasuk anak muda yang mengurus layanan publik, arah perubahan itu menyangkut siapa yang boleh menggabungkan berkas mereka dan untuk apa — pertanyaan yang jawabannya ada di pasal, bukan di judul berita.
+Yang berpindah bukan kepemilikan data ke satu badan. Produsen data tetap beragam, dari kementerian sampai pemerintah desa; yang disatukan adalah standar dan rujukannya agar sistem bisa saling terhubung (interoperabilitas) tanpa memusatkan fisik basis data. Penyelenggaraan SDI dilaksanakan oleh Penyelenggara — badan/lembaga/instansi yang bertanggung jawab kepada Presiden — berkoordinasi dengan Menteri PPN/Kepala Bappenas, bersama Pembina Data, Produsen Data, dan Wali Data.
 
-Di situlah batasnya. Halaman tidak memuat pasal tentang hak subjek data, mekanisme pengaduan, atau sanksi, dan Catatan presisi menyatakan halaman ini tidak menilai dampak UU terhadap privasi warga. Jumlah pasalnya pun belum konsisten: ringkasan menyebut 17 bab dan 138 pasal, sedangkan Fakta kunci dan Catatan presisi menyebut 17 bab dan 13 pasal — selisih itu belum dijelaskan, jadi angka pasal sebaiknya tidak dikutip sampai diperbaiki. Karena itu tidak ada dasar menyatakan rancangan ini memperkuat perlindungan data anak muda, dan tidak ada dasar menyatakan sebaliknya. Horizon waktunya bergantung pada paripurna yang masih berupa target; halaman ini juga belum mencatat nomor RUU maupun daftar fraksi yang mendukung, sehingga tidak ada yang bisa dipakai untuk memperkirakan kapan aturan itu benar-benar berlaku.
+Batasnya perlu dicatat. Peraturan pelaksana UU ini harus ditetapkan paling lama satu tahun sejak diundangkan (Pasal 140), dan produsen data diberi waktu paling lama satu tahun untuk memutakhirkan data sesuai klaster, klasifikasi, dan jenis data yang diatur UU (Pasal 138). Jadi kewajiban hukumnya sudah berlaku, tetapi wujud operasionalnya — termasuk bagaimana hak subjek data dan pengaduan dijalankan dalam praktik — masih bergantung pada peraturan pelaksana yang belum terbit saat halaman ini diperbarui. Halaman ini tidak menilai dampak UU terhadap privasi warga.
 
 ## Fakta kunci
 
-- **Bentuk akhir:** RUU 17 bab dan 13 pasal.
-- **Target pengesahan:** rapat paripurna DPR, 6 Oktober 2026.
+- **Bentuk akhir:** UU Nomor 28 Tahun 2026, 20 bab dan 141 pasal (angka lama halaman ini, 17 bab/138 pasal dan 17 bab/13 pasal, keliru dan sudah dikoreksi dari teks UU).
+- **Pengesahan:** rapat paripurna ke-9 DPR, 6 Oktober 2026.
+- **Penetapan dan pengundangan:** 3 November 2026; LN 2026 Nomor 183, TLN 7223; berlaku sejak diundangkan (Pasal 141).
 - **Tahap sebelumnya:** paripurna Juli 2026 menyetujui RUU sebagai usul inisiatif DPR, delapan fraksi setuju.
 - **Pembahasan Tingkat I:** rampung sebelum 2 Oktober 2026, termasuk pembahasan DIM.
-- **Lembaga baru:** Badan Satu Data Indonesia (BSDI) sebagai orkestrator, bukan pemilik data.
+- **Penyelenggara:** badan/lembaga/instansi yang bertanggung jawab kepada Presiden, berkoordinasi dengan Menteri PPN/Kepala Bappenas (Pasal 1 angka 16, Pasal 27); bukan pemilik data.
+- **Data Dasar Nasional (DDN):** himpunan data nasional rujukan utama yang wajib digunakan dalam perencanaan, pelaksanaan, dan evaluasi pembangunan.
+- **Pencabutan:** semua ketentuan penyelenggaraan SDI sebelumnya dicabut (Pasal 139), termasuk Perpres 39/2019, Perpres 82/2023, dan Perpres 83/2025.
+- **Peralihan:** peraturan pelaksana ditetapkan paling lama satu tahun sejak diundangkan (Pasal 140); pemutakhiran data produsen paling lama satu tahun (Pasal 138).
 
 ## Latar Belakang
 
@@ -85,8 +95,11 @@ Rapat paripurna DPR RI yang dipimpin Ketua DPR Puan Maharani menyetujui RUU Satu
 ### 2026-10-02 — DPR Menyatakan Siap Mengesahkan
 Anggota Baleg DPR Daniel Johan menyatakan DPR bersiap mengesahkan RUU pada paripurna 6 Oktober 2026; pembahasan Tingkat I termasuk pembahasan DIM telah rampung.
 
-### 2026-10-06 — Target Pengesahan di Paripurna
-Target pengesahan pada rapat paripurna DPR. Statusnya target, belum terjadi saat entri ini ditulis pada 5 Oktober 2026.
+### 2026-10-06 — RUU Disahkan di Paripurna DPR
+DPR RI mengesahkan RUU Satu Data Indonesia menjadi undang-undang dalam Rapat Paripurna ke-9 Masa Persidangan I Tahun Sidang 2026–2027 di Gedung DPR RI. RUU merupakan usul inisiatif DPR; pemerintah menyampaikan 1.338 DIM batang tubuh dan 829 DIM penjelasan pada pembicaraan tingkat satu. Menteri PPN/Kepala Bappenas Rachmat Pambudy menyebut pengesahan ini tonggak kedaulatan data nasional; Ketua Panja RUU SDI Sturman Panjaitan menegaskan Data Dasar Nasional tidak berarti seluruh data pemerintah dipusatkan pada satu tempat.
+
+### 2026-11-03 — UU 28/2026 Ditetapkan, Diundangkan, dan Berlaku
+Undang-Undang Nomor 28 Tahun 2026 tentang Satu Data Indonesia ditetapkan dan diundangkan pada 3 November 2026 (LN 2026 Nomor 183, TLN 7223) dan mulai berlaku pada tanggal diundangkan (Pasal 141). Pada saat UU ini berlaku, semua ketentuan peraturan perundang-undangan yang mengatur penyelenggaraan SDI dicabut dan dinyatakan tidak berlaku (Pasal 139), termasuk Perpres 39/2019 tentang Satu Data Indonesia.
 
 ## Aktor yang Terlibat
 
@@ -96,7 +109,7 @@ Target pengesahan pada rapat paripurna DPR. Statusnya target, belum terjadi saat
 
 ## Dampak Langsung
 
-- Belum ada — RUU belum disahkan saat entry ditulis.
+- Payung hukum Satu Data Indonesia naik dari Perpres 39/2019 ke undang-undang; ketentuan penyelenggaraan SDI sebelumnya dicabut (Pasal 139). Dampak operasional bergantung pada peraturan pelaksana yang wajib ditetapkan paling lama satu tahun sejak 3 November 2026 (Pasal 140).
 
 ## Relasi yang Terdokumentasi
 
@@ -104,6 +117,10 @@ Target pengesahan pada rapat paripurna DPR. Statusnya target, belum terjadi saat
 - Badan Satu Data Indonesia (rencana) — [[Prabowo Subianto]]: pembentukan badan diserahkan kepada presiden, berkoordinasi dengan Bappenas.
 
 ## Sumber
+
+- Undang-Undang Nomor 28 Tahun 2026 tentang Satu Data Indonesia, salinan resmi (JDIH DPR, berkas.dpr.go.id), ditetapkan dan diundangkan 3 November 2026. Sumber primer.
+- data.go.id (Sekretariat Satu Data Indonesia, Kementerian PPN/Bappenas), Oktober 2026. "DPR RI Sahkan UU Satu Data Indonesia, Menteri Bappenas: Tonggak Baru Kedaulatan Data Nasional".
+- JDIH BPK (peraturan.bpk.go.id). "UU No. 28 Tahun 2026 tentang Satu Data Indonesia" — metadata LN 2026 Nomor 183, TLN 7223.
 
 - Seantero News, 4 Oktober 2026. "Kikis Ego Sektoral Antarlembaga, DPR Targetkan RUU Satu Data Indonesia Disahkan Pekan Depan".
 - Jurnal Lugas, 4 Oktober 2026. "RUU Satu Data Indonesia Segera Disahkan, Badan Baru Siap Bongkar Ego Sektoral".
@@ -116,8 +133,8 @@ Target pengesahan pada rapat paripurna DPR. Statusnya target, belum terjadi saat
 
 ## Catatan presisi
 
-- **Terverifikasi:** jumlah 17 bab dan 13 pasal, tanggal target 6 Oktober 2026, dan nama Daniel Johan tercatat di halaman ini.
-- **Status target:** pengesahan belum terjadi saat entri ditulis; halaman ini tidak mengklaim RUU sudah disahkan.
+- **Koreksi angka:** halaman ini sebelumnya menyebut 17 bab/138 pasal dan 17 bab/13 pasal; keduanya keliru. Teks UU 28/2026 memuat 20 bab dan 141 pasal, terverifikasi dari salinan resmi.
+- **Status:** pengesahan 6 Oktober 2026 dan pengundangan 3 November 2026 terverifikasi; UU berlaku sejak diundangkan.
 - **Tanggal bulanan:** entri Juli 2026 memakai tanggal 1 sebagai penanda bulan karena sumber tidak menyebut hari.
 - **Bagian dilebur:** Perkembangan Terakhir berisi laporan 4 Oktober 2026 soal target yang sama, sudah tercermin di Kronologi.
 - **Celah data:** nomor RUU dan daftar fraksi yang menyetujui belum dirinci.
