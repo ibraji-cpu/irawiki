@@ -8,7 +8,7 @@ aliases:
 - "FEZ"
 description: "Fahd El Fouz A. Rafiq adalah politikus Partai Golkar dan Ketua DPP Partai Golkar Bidang Hubungan Organisasi Kemasyarakatan periode 2024–2029; ia dua kali divonis korupsi (DPID 2011: 2 tahun 6 bulan; pengadaan Al-Qur'an dan laboratorium komputer MTs 2017: 4 tahun) dan ditetapkan KPK sebagai tersangka untuk ketiga kalinya pada 15 September 2026 dalam dugaan suap dan gratifikasi pengurusan HGB PT Summarecon Agung Tbk di Kabupaten Bogor. Ia mengajukan praperadilan (213/Pid.Pra/2026/PN Jkt.Sel), sidang perdana 4 Desember 2026, dan menjalani pembantaran di RS Polri Kramat Jati sejak 18 November 2026 karena alasan kesehatan."
 date: 2026-11-30
-updated: '2026-11-30'
+updated: '2026-12-26'
 category: aktor
 tags:
 - individu
@@ -59,8 +59,8 @@ pengaruh_media: "tidak diketahui"
 status_hukum: "Tersangka KPK sejak 15 September 2026 (dugaan suap dan gratifikasi pengurusan HGB PT Summarecon Agung Tbk) — belum ada vonis; ditahan 15 September–4 Oktober 2026 (20 hari pertama) di Rutan Cabang Gedung Merah Putih KPK; pembantaran untuk perawatan kesehatan di RS Polri Kramat Jati sejak 18 November 2026; praperadilan terdaftar 213/Pid.Pra/2026/PN Jkt.Sel (25 November 2026), sidang perdana 4 Desember 2026 pukul 09.00 WIB. Dua vonis pidana berkekuatan hukum tetap: DPID 2011 (2 tahun 6 bulan) dan pengadaan Al-Qur'an/laboratorium komputer MTs 2017 (4 tahun)."
 risiko_editorial: "tinggi"
 confidence: "sedang"
-last_updated: "2026-11-30"
-last_verified: "2026-11-30"
+last_updated: "2026-12-26"
+last_verified: "2026-12-26"
 relasi:
 - tipe: terlibat_dalam
   target: aktor/lampri
@@ -166,6 +166,22 @@ Wakil Ketua Umum DPP Partai Golkar Ahmad Doli Kurnia menyatakan kasus hukum Fahd
 
 Fahd mengajukan praperadilan atas status hukumnya ke Pengadilan Negeri Jakarta Selatan. Permohonan itu teregistrasi dengan nomor perkara 213/Pid.Pra/2026/PN Jkt.Sel sejak Rabu, 25 November 2026, dengan klasifikasi "sah atau tidaknya pelaksanaan Upaya Paksa Penetapan Tersangka"; termohonnya adalah KPK. Sidang perdana dijadwalkan pada Jumat, 4 Desember 2026, pukul 09.00 WIB, dengan agenda kehadiran para pihak, pemeriksaan legal standing, dan pembacaan permohonan. Juru Bicara KPK Budi Prasetyo menyatakan KPK menghormati langkah hukum itu dan siap menghadapi proses praperadilan.
 
+### 2026-12-18
+
+Sidang lanjutan praperadilan Fahd El Fouz (213/Pid.Pra/2026/PN Jkt.Sel) berjalan di Pengadilan Negeri Jakarta Selatan pada Jumat, 18 Desember 2026, di hadapan hakim tunggal Frensita Kesuma Twinsani. Tim penasihat hukum Fahd membacakan materi permohonan; Biro Hukum KPK menyampaikan jawaban sekaligus eksepsi pada hari yang sama dan meminta hakim menolak permohonan atau menyatakannya tidak dapat diterima. Menurut Kepala Bagian Litigasi Biro Hukum KPK Natalia Kristianto, KPK menilai permohonan prematur, antara lain karena permintaan rehabilitasi diajukan saat penyidikan masih berlangsung, dan menyatakan penetapan tersangka telah didasarkan pada kecukupan alat bukti. Pembacaan putusan direncanakan pada 30 Desember 2026 (reported, satu sumber).
+
+### 2026-12-21
+
+Sidang praperadilan Fahd El Fouz berlanjut pada Senin, 21 Desember 2026 dengan agenda replik pemohon dan duplik KPK (reported, satu sumber). Menurut kuasa hukum Fahd, Imran Muntaz, replik disampaikan tertulis, sedangkan tanggapan KPK disampaikan lisan. Imran menyatakan pihaknya belum melihat dua alat bukti sah sebagai dasar penetapan tersangka dan menilai perkara ini perdata. Tahap berikutnya adalah pemeriksaan ahli: pemohon berencana menghadirkan tiga ahli dan KPK dua ahli.
+
+### 2026-12-22
+
+Pemeriksaan ahli pihak pemohon berjalan pada Selasa, 22 Desember 2026 (reported, satu sumber). Pemohon menghadirkan tiga ahli hukum pidana: Prof. Dr. Chairul Huda, Jamin Ginting, dan Efendi Saragi. Menurut kuasa hukum Fahd, Imran Muntaz, keterangan ahli dimintakan mengenai prosedur penetapan tersangka, kecukupan dan relevansi dua alat bukti, serta keterkaitan Fahd dengan OTT KPK; pemohon menyatakan Fahd berada di rumah ketika KPK melakukan OTT terhadap pihak lain.
+
+### 2026-12-23
+
+KPK menghadirkan dua ahli dalam sidang praperadilan Fahd El Fouz pada Rabu, 23 Desember 2026 (reported, satu sumber); nama kedua ahli tidak dilaporkan. Menurut kuasa hukum Fahd, Imran Muntaz, keterangan ahli KPK bersifat normatif dan sebagian jawabannya sama dengan ahli pemohon; ia menilai relevansi dua alat bukti dengan Fahd belum dijelaskan dan bukti tertulis KPK belum relevan jelas dengan kliennya. Belum ada laporan mengenai agenda kesimpulan; pembacaan putusan direncanakan pada 30 Desember 2026 (reported, satu sumber).
+
 ## Sumber
 
 1. Komisi Pemberantasan Korupsi, siaran pers No. 54/HM.01.04/KPK/56/9/2026, "KPK Tangkap Tangan Tersangka Dugaan Suap dan Penerimaan Lainnya di Kementerian ATR/BPN", Jakarta, 15 September 2026 — DIBACA PENUH (teks lengkap, 30 November 2026): delapan tersangka (LMP, SON, ADR, LEV, ARF, FEZ, MF, ERW); YA dan LEV sebagai perantara yang mendekati ERW; fee berkode "dua" diduga Rp2 miliar, kesepakatan Rp1,5 miliar, penyerahan Rp1,5 miliar ADR via YA+LEV kepada ERW, Rp200 juta ERW kepada SON di kafe Jakarta Selatan; dugaan gratifikasi lain (mutasi-promosi jabatan, layanan pertanahan; ERW+ARF, ARF+MF+FEZ, LMP+ARF); barang bukti BBE dan uang tunai sekitar Rp106,3 miliar; penahanan 20 hari pertama 15 September–4 Oktober 2026 di Rutan Cabang Gedung Merah Putih KPK; pasal yang disangkakan (605 untuk ADR+LEV; 12/12B untuk SON+ERW dan LMP+ARF+FEZ+MF). https://www.kpk.go.id/id/ruang-informasi/berita/kpk-tangkap-tangan-tersangka-dugaan-suap-dan-penerimaan-lainnya-di-kementerian-atrbpn
@@ -179,9 +195,12 @@ Fahd mengajukan praperadilan atas status hukumnya ke Pengadilan Negeri Jakarta S
 9. Wikipedia bahasa Indonesia, "Komite Nasional Pemuda Indonesia" — daftar ketua umum: nomor 14, Fahd El Fouz Arafiq, 2015–2018, terpilih pada Kongres Luar Biasa (KLB) KNPI di Hotel Kartika Chandra, Jakarta. Dibaca penuh 30 November 2026. https://id.wikipedia.org/wiki/Komite_Nasional_Pemuda_Indonesia
 10. Antara Foto, "Interrogation of suspect Fahd El Fouz", 12 November 2026 — keterangan foto: Fahd El Fouz alias Fahd A. Rafiq, Ketua DPP Partai Golkar Bidang Hubungan Organisasi Kemasyarakatan periode 2024–2029, diperiksa sebagai tersangka dugaan korupsi pengurusan HGB di Kabupaten Bogor. https://www.antarafoto.com/view/2905851/interrogation-of-suspect-fahd-el-fouz
 11. Rakyat Bekasi, "DPP Dikabarkan Tarik Diskresi Ranny di Musda Golkar Kota Bekasi", 23 November 2026 — DPP Partai Golkar dikabarkan menarik surat persetujuan nomor B-1119/DPP/GOLKAR/IX/2026 (9 September 2026) untuk pencalonan Ranny Fahd Arafiq; pernyataan Wakil Ketua Umum DPP Golkar Ahmad Doli Kurnia (23/11/2026) tentang dampak kasus Fahd terhadap pencalonan istrinya. Dibaca penuh 30 November 2026. https://rakyatbekasi.com/buntut-kasus-suami-dpp-dikabarkan-tarik-diskresi-ranny-fahd-arafiq-di-musda-golkar-kota-bekasi/
+13. Publika, 24 Desember 2026 — laporan sidang praperadilan Fahd El Fouz 18–23 Desember 2026 berdasarkan keterangan kuasa hukum Fahd, Imran Muntaz (ahli KPK 23 Desember 2026, nama kedua ahli tidak disebut; agenda kesimpulan belum ada laporan; pembacaan putusan direncanakan 30 Desember 2026). Satu sumber, berpenanda reported pada entri 18–23 Desember 2026.
 12. Michael Buehler, "The Jhonlin Group's coal corridor from Indonesia", *Medium*, 26 Desember 2025 — dibaca penuh dan dicari kata "Fahd": TIDAK menyebut Fahd El Fouz / Fahd A. Rafiq sama sekali; tidak ada kaitan yang ditemukan antara Fahd dan Jhonlin Group, Haji Isam, atau perdagangan batubara. https://medium.com/@michi.buehler_52708/the-jhonlin-groups-coal-corridor-from-indonesia-9c4497c08aa7
 
 ## Catatan
+
+- Entri praperadilan 18–23 Desember 2026 berpenanda reported (satu sumber, Publika 24 Desember 2026 via kuasa hukum pemohon Imran Muntaz): status Fahd tetap tersangka; klaim dua alat bukti, sifat perdata, posisi Fahd saat OTT, dan penilaian atas ahli KPK adalah pernyataan kuasa hukum pemohon yang teratribusi, bukan fakta terverifikasi. Pembacaan putusan 30 Desember 2026 adalah rencana menurut laporan itu, bukan kepastian.
 
 - Dua varian nama adalah ORANG YANG SAMA: KPK dan seluruh pemberitaan memakai "Fahd El Fouz (FEZ) alias Fahd A Rafiq" untuk satu orang. Nama lengkap resminya, menurut penetapan PN Depok No. 269/Pdt.P/2022/PN Dpk, adalah Fahd El Fouz A. Rafiq. Judul halaman ini memakai nama lengkap tersebut; kedua varian stub ("Fahd El Fouz" dan "Fahd A. Rafiq") dicatat sebagai alias.
 - TIDAK ADA kaitan dengan Jhonlin Group / Haji Isam / batubara: hipotesis awal bahwa entitas ini terkait jaringan batubara Jhonlin TIDAK terbukti. Artikel Michael Buehler (Medium, 26/12/2025) — sumber utama soal koridor batubara Jhonlin — dibaca penuh dan tidak menyebut nama Fahd sama sekali. Seluruh sumber yang ditemukan menempatkan Fahd dalam perkara pertanahan ATR/BPN–Summarecon 2026, bukan batubara Kalimantan Selatan. Jangan tulis kaitan Jhonlin sebagai fakta.
