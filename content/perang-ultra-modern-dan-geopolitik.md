@@ -2,7 +2,7 @@
 title: "Perang Ultra Modern dan Geopolitik"
 description: Tipologi perang ultra modern — narasi, ekonomi, sumber daya — plus kronologi tekanan terhadap ekonomi Indonesia 2026 (MSCI, IHSG, DHE, DSI).
 date: 2026-10-17
-updated: '2026-11-12'
+updated: '2026-12-27'
 entity_type: topik
 entity_id: "perang-ultra-modern-dan-geopolitik"
 aliases:
@@ -19,7 +19,7 @@ confidence: 7
 risiko_editorial: "sedang"
 kategori: pasar-dan-kepemilikan
 kategori_tambahan: [sumber-daya-alam]
-last_updated: "2026-11-12"
+last_updated: "2026-12-27"
 ---
 
 # Perang Ultra Modern dan Geopolitik
@@ -40,6 +40,8 @@ Tiga tekanan datang bersamaan sepanjang 2026: IHSG anjlok, rupiah menembus Rp18.
 - **PP 21/2026 (DHE SDA):** berlaku 1 Juni 2026; eksportir nonmigas wajib menempatkan 100% devisa di rekening dalam negeri minimal 12 bulan, konversi ke rupiah maksimal 50%.
 - **PP 26/2026 (kanal tunggal):** ekspor batubara, CPO, dan ferroalloy dialihkan ke PT Danantara Sumberdaya Indonesia; penuh berlaku Januari 2027.
 - **Net sell asing 16 Oktober 2026:** BBCA Rp2,3 triliun, BBRI Rp1,15 triliun, BMRI Rp868 miliar.
+- **IHSG sepanjang 2026 s.d. akhir Oktober:** turun 42,2% (Bank Dunia, *Indonesia Economic Prospects* Desember 2026); investor asing jual bersih saham sekitar US$5,6 miliar, sementara obligasi pemerintah dan SRBI menerima arus masuk bersih sekitar US$9 miliar pada periode yang sama.
+- **BI-Rate 16 Desember 2026:** naik 25 bps menjadi 6,25% — kenaikan kelima sepanjang 2026, total 150 bps dari 4,75%.
 
 ## Tipologi Perang Ultra Modern (kerangka pembelajaran)
 
@@ -93,6 +95,14 @@ Ketua Dewan Komisioner Otoritas Jasa Keuangan (OJK) Friderica Widyasari Dewi men
 
 MSCI mengumumkan hasil November 2026 Index Review pada Rabu, 11 November 2026 (waktu Jenewa), atau Kamis, 12 November 2026 dini hari WIB. Dari MSCI Global Standard, dua saham Indonesia keluar: PT Barito Pacific Tbk (BRPT) keluar dari indeks, sedangkan PT Bumi Resources Minerals Tbk (BRMS) turun kelas ke MSCI Indonesia Small Cap. Dari Small Cap, tujuh saham keluar: PT Avia Avian Tbk (AVIA), PT Ciputra Development Tbk (CTRA), PT Dayamitra Telekomunikasi Tbk (MTEL), PT Elang Mahkota Teknologi Tbk (EMTK), PT Jasa Marga (Persero) Tbk (JSMR), PT Rukun Raharja Tbk (RAJA), dan PT Solusi Sinergi Digital Tbk (WIFI). Tidak ada saham baru yang masuk ke indeks mana pun. Dengan demikian, saham Indonesia yang tersisa di MSCI Global Standard tinggal tujuh: BBCA, BBRI, BMRI, TLKM, ASII, BBNI, dan UNTR; di Small Cap tersisa 28 saham. Perubahan dieksekusi pada penutupan perdagangan 30 November 2026 dan berlaku efektif 1 Desember 2026. MSCI masih membekukan penambahan saham baru, kenaikan foreign inclusion factor (FIF), dan promosi dari Small Cap ke Global Standard untuk pasar Indonesia. Mengutip riset Ciptadana Sekuritas Asia (12 November 2026), hasil review ini tidak mengejutkan; Ciptadana memperkirakan bobot Indonesia di indeks MSCI turun ke sekitar 0,35% dari 0,43% pada September 2026, yang berpotensi memicu arus keluar dana pasif tambahan pada tanggal efektif. MTEL juga masuk daftar High Shareholding Concentration (HSC) Bursa Efek Indonesia yang berlaku mulai 13 November 2026, sehingga dikeluarkan dari perhitungan IHSG.
 
+### 2026-12-08 — Bank Dunia meluncurkan Indonesia Economic Prospects Desember 2026: IHSG turun 42,2% sepanjang tahun s.d. Oktober
+
+Bank Dunia meluncurkan laporan *Indonesia Economic Prospects* (IEP) edisi Desember 2026 bertajuk *Growing Better: Shaping Indonesia's Food System to Deliver Productivity-Led Growth and Jobs* di Jakarta pada Selasa, 8 Desember 2026. Laporan itu mencatat Indeks Harga Saham Gabungan (IHSG) turun 42,2% sepanjang 2026 hingga akhir Oktober, di tengah kekhawatiran investor terhadap transparansi pasar, pembentukan harga, dan praktik perdagangan yang adil; tekanan sempat mereda pada triwulan III 2026 sebelum kembali meningkat pada Oktober setelah muncul usulan reklasifikasi indeks saham Indonesia (konsultasi MSCI, berjalan sampai 30 April 2027). Investor asing tercatat jual bersih saham Indonesia sekitar US$5,6 miliar (sekitar Rp102,91 triliun dengan asumsi kurs Rp18.377 per dolar AS) hingga Oktober 2026, sedangkan obligasi pemerintah dan Sekuritas Rupiah Bank Indonesia (SRBI) menerima arus masuk bersih sekitar US$9 miliar (sekitar Rp165,39 triliun) pada periode yang sama — tekanan modal asing terkonsentrasi di saham. Bank Dunia juga mencatat rupiah sempat melemah melewati Rp18.000 per dolar AS pada awal 2026. Untuk pertumbuhan, laporan itu memakai angka triwulan III 2026 sebesar 5,5% (pembulatan Bank Dunia atas 5,47% BPS) dan memproyeksikan pertumbuhan 5,3% pada 2026, 5,2% pada 2027, dan 5,3% pada 2028 — angka proyeksi, bukan realisasi.
+
+### 2026-12-16 — Bank Indonesia menaikkan BI-Rate 25 bps menjadi 6,25%
+
+Rapat Dewan Gubernur Bank Indonesia pada 15–16 Desember 2026 memutuskan menaikkan suku bunga acuan (BI-Rate) sebesar 25 basis poin menjadi 6,25%, suku bunga *Deposit Facility* menjadi 5,50%, dan suku bunga *Lending Facility* menjadi 7,00%. Gubernur BI Destry Damayanti menyatakan kenaikan itu langkah lanjutan untuk memperkuat stabilisasi nilai tukar rupiah dari dampak ketidakpastian global serta langkah *pre-emptive* menjaga inflasi 2026–2027 dalam sasaran 2,5±1%. Kenaikan Desember adalah kenaikan kelima sepanjang 2026: BI-Rate naik total 150 basis poin dari 4,75% menjadi 6,25%, setelah kenaikan November 2026 ke 6,00%.
+
 ## Aktor yang Terlibat
 
 - **MSCI (Morgan Stanley Capital International)** — Penyedia indeks global; membuka konsultasi penurunan klasifikasi Indonesia ke *Standalone Market* (15 Okt 2026).
@@ -111,9 +121,15 @@ MSCI mengumumkan hasil November 2026 Index Review pada Rabu, 11 November 2026 (w
 - **Konten 1M65:** "Indonesia is Collapsing!!!!" (YouTube Short, bertag #1M65). https://www.youtube.com/shorts/cxHtfLTjUmI
 - **Liputan The Economist:** Lowy Institute. "What The Economist missed about Indonesia." https://www.lowyinstitute.org/the-interpreter/what-the-economist-missed-about-indonesia
 - ActaIndonesia.com — https://actaindonesia.com/ojk-jatuhkan-denda-rp252-triliun-kepada-pelaku-pelanggaran-pasar-modal/ — 23 Oktober 2026
+- **2026-12-08 (IEP Bank Dunia):** Bank Dunia. "Indonesia Can Sustain Economic Resilience through Higher Productivity and Better Jobs." Siaran pers, 8 Desember 2026. https://www.worldbank.org/in/news/press-release/2026/12/08/indonesia-can-sustain-economic-resilience-through-higher-productivity-and-better-j ; CNN Indonesia via LensaHukum. "Bank Dunia Catat Asing Tarik Rp102,91 Triliun dari Saham RI." https://lensahukum.co.id/bank-dunia-arus-keluar-modal-saham ; Kementerian Koordinator Bidang Perekonomian. "Outlook ADB dan Bank Dunia Sama-Sama Naikkan Proyeksi Ekonomi Indonesia." 10 Desember 2026. https://ekon.go.id/publikasi/detail/7298/outlook-adb-dan-bank-dunia-sama-sama-naikkan-proyeksi-ekonomi-indonesia-pertumbuhan-di-atas-5-inflasi-terjaga-manufaktur-ekspansi
+- **2026-12-16 (BI-Rate):** Validnews. "BI-Rate Naik 25 Bps Ke 6,25%, Sepanjang 2026 Naik Total 150 Bps." 16 Desember 2026. https://validnews.id/ekonomi/2026/12/16/bi-rate-naik-25-bps-ke-625-sepanjang-2026-naik-total-150-bps-143300872 ; CNA Indonesia. "Suku Bunga BI Naik Jadi 6,25 Persen, Rupiah Masih Tertekan." https://www.cna.id/indonesia/bi-rate-suku-bunga-desember-2026-rupiah-kpr-54361
+- **Pemicu cek 2026-12-27:** Anggawira. "Ekonomi Tumbuh, Kepercayaan Rontok: Indonesia Harus Ngapain di 2027?" detikFinance (kolom), 27 Desember 2026. https://finance.detik.com/berita-ekonomi-bisnis/d-8815213/ekonomi-tumbuh-kepercayaan-rontok-indonesia-harus-ngapain-di-2027 — kolom opini; angka-angkanya dicek ke sumber di atas sebelum masuk entri, rekomendasi tujuh agenda penulis tidak dicatat sebagai peristiwa.
 - **2026-11-12 (MSCI November 2026 Index Review):** Bareksa. "Daftar Lengkap Saham RI Keluar MSCI November 2026 dan Dampaknya." 12 November 2026. https://www.bareksa.com/berita/saham/2026-11-12/daftar-lengkap-saham-ri-keluar-msci-november-2026-dan-dampaknya
 
 ## Catatan presisi
+
+- **IEP Desember 2026:** angka IHSG −42,2% adalah perubahan sepanjang tahun hingga akhir Oktober 2026 menurut Bank Dunia, bukan posisi Desember; net sell asing US$5,6 miliar dan arus masuk obligasi/SRBI US$9 miliar adalah catatan Bank Dunia untuk periode yang sama. Proyeksi pertumbuhan 5,3% (2026), 5,2% (2027), 5,3% (2028) adalah proyeksi Bank Dunia, bukan realisasi; angka triwulan III 2026 5,5% di laporan itu pembulatan atas 5,47% BPS (rilis 5 November 2026).
+- **BI-Rate:** kenaikan 16 Desember 2026 ke 6,25% adalah keputusan RDG 15–16 Desember 2026; total kenaikan 2026 sebesar 150 bps dari 4,75% menurut pemberitaan hasil RDG.
 
 - **Terverifikasi:** angka IHSG 16 Oktober 2026 (−11,57% ke 5.185,11; *trading halt* 30 menit) dan konsultasi MSCI 15 Oktober 2026 dirujuk ke Reuters, Securities.io, dan Bulatan Times di bagian Sumber.
 - **Kerangka, bukan fakta:** tipologi tiga jenis perang ultra modern adalah rumusan Agus M. Maksum (naskah 17 Oktober 2026), bukan kategori akademik baku. Ia dipakai sebagai alat baca, bukan kesimpulan.
