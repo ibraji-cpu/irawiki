@@ -7,6 +7,7 @@ tags: ["ekonomi", "IHSG", "Bank Dunia", "Bank Indonesia", "anak muda"]
 categories: ["Opini"]
 draft: false
 ai_generated: true
+audio_path: "/audio/ekonomi-tumbuh-kepercayaan-rontok-komentar-anggawira-2027.mp3"
 ---
 
 # Ekonomi Tumbuh, Kepercayaan Rontok: Mengomentari Opini Anggawira soal 2027
