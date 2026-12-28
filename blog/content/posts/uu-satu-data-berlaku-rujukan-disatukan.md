@@ -7,6 +7,7 @@ tags: ["Satu Data Indonesia", "UU 28/2026", "data", "kebijakan publik", "anak mu
 categories: ["Opini"]
 draft: false
 ai_generated: true
+audio_path: "/audio/uu-satu-data-berlaku-rujukan-disatukan.mp3"
 ---
 
 # UU Satu Data Sudah Berlaku: Datanya Tidak Dipusatkan, Rujukannya yang Disatukan
