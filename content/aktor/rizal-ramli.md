@@ -77,7 +77,7 @@ Presiden Abdurrahman Wahid menunjuk Rizal Ramli sebagai Kepala Bulog. Ia menghap
 
 ### 2000-08-23
 
-Rizal Ramli diangkat menjadi Menteri Koordinator Bidang Ekonomi, Keuangan dan Industri menggantikan Kwik Kian Gie. Ia mencanangkan 10 Program Percepatan Pemulihan Ekonomi, mendorong penghapusan kepemilikan silang (cross-ownership) antara PT Telkom dan PT Indosat, dan menyelamatkan PT PLN dari kebangkrutan tanpa suntikan dana melalui revaluasi aset, sehingga modal PLN yang minus Rp9 triliun menjadi surplus Rp119,4 triliun.
+Rizal Ramli diangkat menjadi Menteri Koordinator Bidang Ekonomi, Keuangan dan Industri menggantikan Kwik Kian Gie. Ia mencanangkan 10 Program Percepatan Pemulihan Ekonomi, mendorong penghapusan kepemilikan silang (cross-ownership) antara PT Telkom dan PT Indosat, dan, menurut penuturan Rizal Ramli sendiri, menyelamatkan PT PLN dari kebangkrutan tanpa suntikan dana melalui revaluasi aset, sehingga modal PLN yang minus Rp9 triliun menjadi surplus Rp119,4 triliun.
 
 ### 2001-06-12
 
@@ -117,4 +117,4 @@ Kisah Rizal Ramli menunjukkan jalur masuk ke ruang kebijakan tidak selalu dimula
 
 ## Catatan presisi
 
-Halaman ini disusun 28 Desember 2026 dari materi biografi yang dibagikan pengguna, yang pada dasarnya salinan profil Wikipedia, sesudah klaim kuncinya dicek ke sumber media di atas. Sebutan "memimpin Bulog selama 15 bulan" pada materi sumber tidak dipakai karena tidak konsisten dengan rentang jabatannya, Maret 2000 sampai 19 Februari 2001. Angka konsolidasi rekening Bulog 117 menjadi 9 dan revaluasi PLN minus Rp9 triliun menjadi surplus Rp119,4 triliun mengikuti laporan Validnews dan InvestorTrust. Klaim tawaran jabatan yang ditolak, survei kinerja menteri lima besar, dan rincian kehidupan pribadi pada materi sumber tidak dimasukkan karena belum terverifikasi ke sumber independen dalam pengecekan ini.
+Halaman ini disusun 28 Desember 2026 dari materi biografi yang dibagikan pengguna, yang pada dasarnya salinan profil Wikipedia, sesudah klaim kuncinya dicek ke sumber media di atas. Sebutan "memimpin Bulog selama 15 bulan" pada materi sumber tidak dipakai karena tidak konsisten dengan rentang jabatannya, Maret 2000 sampai 19 Februari 2001. Angka konsolidasi rekening Bulog 117 menjadi 9 terkorroborasi di luar Wikipedia. Angka revaluasi PLN bervariasi antarpenuturan: Rp119,4 triliun adalah versi penuturan Rizal Ramli sendiri, sedangkan laporan 2015 menyebut surplus Rp104 triliun, jadi angka itu ditulis dengan atribusi, bukan fakta polos. Klaim tawaran jabatan yang ditolak, survei kinerja menteri lima besar, dan rincian kehidupan pribadi pada materi sumber tidak dimasukkan karena belum terverifikasi ke sumber independen dalam pengecekan ini.
