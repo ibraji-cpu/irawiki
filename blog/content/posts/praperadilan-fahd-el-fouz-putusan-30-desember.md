@@ -7,6 +7,7 @@ tags: ["Fahd El Fouz", "KPK", "praperadilan", "ATR/BPN", "korupsi", "anak muda"]
 categories: ["Opini"]
 draft: false
 ai_generated: true
+audio_path: "/audio/praperadilan-fahd-el-fouz-putusan-30-desember.mp3"
 ---
 
 # Besok Diputus: Praperadilan Fahd El Fouz Menguji Cara KPK Menetapkan Tersangka
