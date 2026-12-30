@@ -9,6 +9,7 @@ categories: ["Opini"]
 draft: false
 ai_generated: true
 aliases: ["/posts/tiket-bts-ludes-ekonomi-tumbuh-gen-z-ngutang-hiburan/", "/posts/tiket-bts-ludes-belum-tentu-daya-beli-anak-muda-sehat/"]
+audio_path: "/audio/tiket-bts-ludes-utang-pinjol-paylater-naik-ada-hubungannya.mp3"
 ---
 
 # Tiket BTS Ludes, Utang Pinjol dan Paylater Naik, Ada Hubungannya?
