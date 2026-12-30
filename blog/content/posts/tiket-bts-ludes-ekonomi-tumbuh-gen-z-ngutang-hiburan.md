@@ -7,6 +7,7 @@ tags: ["BTS", "Gen Z", "LPEM FEB UI", "pertumbuhan ekonomi", "daya beli", "anak 
 categories: ["Opini"]
 draft: false
 ai_generated: true
+audio_path: "/audio/tiket-bts-ludes-ekonomi-tumbuh-gen-z-ngutang-hiburan.mp3"
 ---
 
 # Tiket BTS Ludes, Ekonomi Tumbuh kata BPS: Kenapa Gen Z Tetap Ngutang buat Hiburan?
