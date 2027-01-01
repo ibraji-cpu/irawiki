@@ -14,6 +14,10 @@ audio_path: "/audio/lipstick-effect-versi-lari-anak-muda-kabur-ke-jalan.mp3"
 
 **PHK tidak perlu diromantisasi supaya kisah Henry Prayoga terasa berarti.** Yang menarik dari larinya bukan anggapan bahwa kehilangan pekerjaan itu berkah, melainkan cara seorang anak muda menepati janji, mengolah frustrasi, dan membuktikan ke dirinya sendiri bahwa hidupnya belum berhenti.
 
+{{< voxira id="1g6XWmAEMK4TFXD5V4e48yFndHc3pwEIT" title="Voxira: Lipstick Effect Versi Lari" >}}
+Tonton versi videonya: kena layoff, Henry malah lari Jakarta sampai Jogja. Video Voxira Ira Amalia, dibuat dengan bantuan AI.
+{{< /voxira >}}
+
 *Guys*, **Henry Prayoga**, 24 tahun, tiba di Tugu Yogyakarta pada malam 28 Desember 2026 setelah berlari 588,82 kilometer dari Monas, Jakarta. Ia berangkat 18 Desember dini hari, menempuh rute selatan Jawa lewat Purwakarta, Bandung, Tasikmalaya, Majenang, Cilacap, dan Kebumen, lalu menghadapi Jalan Daendels yang lurus lebih dari 40 kilometer menuju Kulon Progo. Total waktunya sekitar 10 hari 17 jam termasuk istirahat. Tulisan ini kususun dari sintesis data **Wiki Ira Amalia**, terutama hub Kinerja Pemerintahan, artikel kami soal tiket BTS dan *lipstick effect*, dan liputan terbaru soal Henry yang kubuka dan kuperiksa. Seperti biasa, aku pisahkan mana fakta, mana klaim, mana tafsirku.
 
 Faktanya, lari ini bukan keputusan spontan seusai layoff. Henry menjanjikan lari Jakarta-Yogyakarta bila pengikut media sosialnya mencapai 10 ribu, target itu tercapai, dan janji itu ditagih berbulan-bulan sejak pertengahan tahun. Rencana awalnya 24 sampai 31 Desember 2026, menyesuaikan cuti dan *wellness break* kantor. Awal Desember ia kena layoff dari perusahaan transportasi online berbasis aplikasi, email perpisahannya bertanggal 4 Desember menurut liputan yang kubaca, lalu jadwal lari dimajukan ke 18 Desember. Ia juga bukan pelari pemula: sepanjang 2026 ia menuntaskan sejumlah lari ultra 50 sampai 100 kilometer, berlatih khusus 15 hari, dan dikawal marshal motor serta mobil logistik. **Jadi ini bukan kisah orang putus asa yang tiba-tiba lari tanpa persiapan. Ini janji lama yang menemukan waktu barunya karena pekerjaan hilang.**

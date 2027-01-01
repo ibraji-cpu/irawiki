@@ -1,0 +1,13 @@
+{{- /* Embed video vertikal Voxira (9:16) dari Google Drive.
+     Pakai: {{< voxira id="DRIVE_FILE_ID" title="Judul video" >}}caption{{< /voxira >}} */ -}}
+<figure class="voxira-embed" style="margin:1.5rem auto;max-width:400px;">
+  <div style="position:relative;width:100%;aspect-ratio:9/16;background:#191919;border-radius:12px;overflow:hidden;">
+    <iframe src="https://drive.google.com/file/d/{{ .Get "id" }}/preview"
+      title="{{ .Get "title" | default "Video Voxira Ira Amalia" }}"
+      style="position:absolute;inset:0;width:100%;height:100%;border:0;"
+      loading="lazy" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+  </div>
+  {{- with .Inner }}
+  <figcaption style="margin-top:.6rem;font-size:.9rem;line-height:1.5;text-align:center;">{{ . | markdownify }}</figcaption>
+  {{- end }}
+</figure>
