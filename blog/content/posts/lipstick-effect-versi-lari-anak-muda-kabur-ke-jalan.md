@@ -7,6 +7,7 @@ tags: ["Henry Prayoga", "Gen Z", "layoff", "lipstick effect", "LPEM FEB UI", "an
 categories: ["Opini"]
 draft: false
 ai_generated: true
+audio_path: "/audio/lipstick-effect-versi-lari-anak-muda-kabur-ke-jalan.mp3"
 ---
 
 # Lipstick Effect Versi Lari: Kenapa Anak Muda Kabur ke Jalan saat Keadaan Sulit?
