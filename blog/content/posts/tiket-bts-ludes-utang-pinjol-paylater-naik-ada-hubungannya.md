@@ -16,6 +16,10 @@ audio_path: "/audio/tiket-bts-ludes-utang-pinjol-paylater-naik-ada-hubungannya.m
 
 **Utang digital memang naik kata OJK. Tapi data agregat Oktober 2026 itu belum membuktikan penonton BTS yang berutang, dan stadion penuh tetap bukan rapor daya beli.**
 
+{{< voxira id="1ROSkntmDs_CZBpUw9NVwCcJ1xeUHgJhu" title="Voxira: Tiket BTS Ludes, Utang Pinjol dan Paylater Naik" >}}
+Tonton versi videonya: tiket ludes, utang digital naik, tapi hubungannya belum terbukti. Video Voxira Ira Amalia, dibuat dengan bantuan AI.
+{{< /voxira >}}
+
 *Terakhir diperbarui: 30 Desember 2026.*
 
 > **Catatan koreksi, 30 Desember 2026:** Versi pertama artikel ini memberi kesan penonton BTS dan anak muda pada umumnya berutang untuk hiburan. Kesan itu tidak ditopang data yang kami kutip, jadi judul, alamat artikel, dan ringkasan audionya kami ubah, alamat lama diarahkan ke alamat baru, denominator angka 41,3% Tunaiku kami betulkan, pernyataan peneliti LPEM soal utang kami tulis sebagai dugaan, harga tiket dan atribusi angka Rp667 ribu kami sesuaikan dengan sumber aslinya, daftar pustaka kami lengkapi, dan data utang pinjol serta paylater OJK kami tambahkan agar pertanyaannya bisa dijawab dengan angka. Argumen utamanya tidak berubah: tiket ludes bukan bukti daya beli mayoritas sehat.
@@ -41,6 +45,10 @@ Ada konteks politiknya juga. LPEM FEB UI meluncurkan buku *Tinjauan Kritis Ekono
 Buat Gen Z, konser bukan urusan remeh. Musik, fandom, dan nonton bareng teman adalah bagian dari hidup sosial. Menyalahkan penonton BTS karena dianggap tidak tahu prioritas itu gampang dan malas; banyak yang menabung bertahun-tahun dan memangkas pos lain. Masalahnya muncul kalau negara ikut memakai keramaian konser sebagai bukti rakyat sejahtera, padahal cara penontonnya membayar saja belum terukur. Kementerian Pariwisata memproyeksikan perputaran uang dari pengeluaran penonton konser BTS Rp1,9 triliun sampai Rp2,8 triliun. Itu proyeksi, rinciannya tidak dipublikasikan, bukan realisasi, dan bukan bukti daya beli mayoritas pulih. Penonton domestiknya pun diperkirakan hanya sekitar 0,05% penduduk Indonesia. **Satu stadion penuh tidak bisa mewakili 284 juta orang.**
 
 Pelajaran buat kita bukan berhenti nonton konser. Pelajarannya adalah membaca angka dengan kepala dingin. Kalau tiket ludes, tanyakan siapa yang mampu, siapa yang memaksakan diri, dan siapa yang tidak pernah masuk hitungan karena sejak awal tidak sanggup membeli. Kalau ekonomi tumbuh, tanyakan upah riil naik atau tidak, kerja formal bertambah atau tidak, dan harga pangan serta sewa bergerak ke mana. **Anak muda tidak butuh ceramah soal gaya hidup; anak muda butuh pekerjaan layak, upah yang mengejar harga, dan perlindungan dari utang konsumtif yang menjerat.** Karena itu, anak muda wajib diikutkan dalam politik, bukan cuma gimmick pas pemilu.
+
+{{< voxira id="1cyuocIFxOXei1_eL6FpFbCdui1ykCtX1" title="Voxira versi data: Tiket BTS dan utang digital" >}}
+Versi datanya, 42 detik: angka BPS dan OJK digambar satu per satu, ujungnya tetap sama, hubungannya belum terbukti. Video Voxira Ira Amalia, dibuat dengan bantuan AI.
+{{< /voxira >}}
 
 ## Daftar Pustaka
 
