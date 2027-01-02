@@ -5,7 +5,9 @@ set -e
 # Tanpa ini: ModuleNotFoundError di generate_audio_summary.py -> step audio mati senyap.
 export PYTHONPATH=/home/ubuntu/.local/lib/python3.14/site-packages
 # ffmpeg dipakai TTS (PCM -> MP3)
-export PATH=/home/ubuntu/.hermes/tools/ffmpeg-9.0.1-linux-x64/bin:$PATH
+# ffmpeg di ira-ops (dipindah dari ~/.hermes, paket pemindahan Hermes 2027-01-03);
+# fallback folder lama selama masa transisi.
+export PATH=/home/ubuntu/ira-ops/tools/ffmpeg-9.0.1-linux-x64/bin:/home/ubuntu/.hermes/tools/ffmpeg-9.0.1-linux-x64/bin:$PATH
 
 echo "🚀 Memulai proses publish blog..."
 cd /home/ubuntu/irawiki/blog
